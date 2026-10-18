@@ -3,230 +3,219 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>A. Ganesh | Portfolio</title>
+  <title>A Ganesh | Portfolio</title>
   <link rel="stylesheet" href="style.css" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link
-    href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Space+Grotesk:wght@400;500;600;700&display=swap"
+    href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Inter:wght@300;400;500;600;700;800&family=Noto+Sans+Tamil:wght@600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap"
     rel="stylesheet"
   />
 </head>
 <body>
 
-  <!-- ========== NAVIGATION ========== -->
+  <!-- TOP NAVIGATION BAR -->
   <nav class="navbar" id="navbar">
     <div class="nav-container">
-      <a href="#home" class="nav-logo">
-        <span class="logo-bracket">&lt;</span>AG<span class="logo-bracket">/&gt;</span>
+      <a href="#welcome" class="nav-logo">
+        <span class="logo-bracket">&lt;</span>A Ganesh<span class="logo-bracket">/&gt;</span>
       </a>
-      <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation menu" aria-expanded="false">
         <span></span><span></span><span></span>
       </button>
       <ul class="nav-links" id="navLinks">
-        <li><a href="#home"      class="nav-link">Home</a></li>
-        <li><a href="#about"     class="nav-link">About</a></li>
-        <li><a href="#skills"    class="nav-link">Skills</a></li>
-        <li><a href="#projects"  class="nav-link">Projects</a></li>
+        <li><a href="#welcome" class="nav-link active">Home</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
         <li><a href="#education" class="nav-link">Education</a></li>
-        <li><a href="#contact"   class="nav-link">Contact</a></li>
+        <li><a href="#skills" class="nav-link">Skills</a></li>
+        <li><a href="#resume" class="nav-link">Resume</a></li>
+        <li><a href="#certificates" class="nav-link">Certificates</a></li>
+        <li><a href="#projects" class="nav-link">Projects</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
       </ul>
     </div>
   </nav>
 
-  <!-- ========== HERO ========== -->
-  <section class="hero" id="home">
-    <div class="hero-bg-shapes">
-      <div class="shape shape-1"></div>
-      <div class="shape shape-2"></div>
-      <div class="shape shape-3"></div>
+  <!-- SECTION 1: WELCOME SCREEN (IMAGE REFERENCE: A. GANESH PORTFOLIO) -->
+  <section class="welcome-section" id="welcome">
+    <!-- Top-Right Ribbon Wave Pattern -->
+    <div class="welcome-wave-tr" aria-hidden="true">
+      <img src="images/wave-top-right.png" alt="" class="wave-art wave-art-tr" />
     </div>
-    <div class="hero-container">
-      <div class="hero-photo-wrapper">
-        <div class="hero-photo-ring">
-          <div class="hero-photo-placeholder" aria-label="Profile photo placeholder">
-            <svg viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-              <circle cx="60" cy="45" r="22" fill="rgba(255,255,255,0.35)"/>
-              <ellipse cx="60" cy="95" rx="35" ry="22" fill="rgba(255,255,255,0.35)"/>
-            </svg>
-            <span class="photo-hint">Your Photo Here</span>
-          </div>
-        </div>
-      </div>
-      <div class="hero-content">
-        <p class="hero-greeting">👋 Hi, I'm</p>
-        <h1 class="hero-name">A. Ganesh</h1>
-        <p class="hero-role">
-          <span class="role-tag">Student / Fresher</span>
-          &nbsp;|&nbsp;
-          <span class="role-tag">Python &amp; Machine Learning Enthusiast</span>
-        </p>
-        <p class="hero-sub">Passionate about building intelligent solutions with Python and Machine Learning.</p>
-        <div class="hero-cta">
-          <a href="#projects" class="btn btn-primary">View Projects</a>
-          <a href="#contact"  class="btn btn-outline">Contact Me</a>
-        </div>
+
+    <!-- Bottom-Left Ribbon Wave Pattern -->
+    <div class="welcome-wave-bl" aria-hidden="true">
+      <img src="images/wave-bottom-left.png" alt="" class="wave-art wave-art-bl" />
+    </div>
+
+    <!-- Center Content: A. Ganesh + — PORTFOLIO — -->
+    <div class="welcome-center-content">
+      <h1 class="welcome-main-title">A. Ganesh</h1>
+      <div class="welcome-portfolio-wrap">
+        <span class="portfolio-dash" aria-hidden="true"></span>
+        <span class="portfolio-label">PORTFOLIO</span>
+        <span class="portfolio-dash" aria-hidden="true"></span>
       </div>
     </div>
-    <a href="#about" class="scroll-indicator" aria-label="Scroll down">
-      <div class="scroll-arrow"></div>
+
+    <!-- Subtle Scroll Down Indicator -->
+    <a href="#hero" class="scroll-down-hint" aria-label="Scroll to portfolio content">
+      <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2">
+        <path d="M7 13l5 5 5-5M12 6v12"/>
+      </svg>
     </a>
   </section>
 
-  <!-- ========== ABOUT ========== -->
+  <!-- MAIN HERO SECTION (IMAGE 1 - TOP LEFT SLIDE) -->
+  <section class="hero-section" id="hero">
+    <div class="container hero-layout">
+      
+      <!-- Left Content -->
+      <div class="hero-text-content">
+        <div class="hero-header-tag">
+          <span class="portfolio-label">MY PORTFOLIO</span>
+          <span class="portfolio-tag-line">Learn &bull; Build &bull; Grow</span>
+        </div>
+
+        <h1 class="hero-main-title">Hi, I'm A Ganesh</h1>
+        <p class="hero-subtitle-degree">BSC COMPUTER SCIENCE GRADUATE</p>
+
+        <h2 class="hero-hook">Turning Ideas Into Digital Solutions</h2>
+        <p class="hero-bio-short">
+          Passionate B.Sc. Computer Science student skilled in Python programming, web development, and UI/UX design. Eager to build innovative, user-friendly software applications and solve real-world problems.
+        </p>
+
+        <ul class="hero-feature-list">
+          <li>
+            <span class="feature-icon">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+            </span>
+            <span>Web Development</span>
+          </li>
+          <li>
+            <span class="feature-icon">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+            </span>
+            <span>Cyber Security</span>
+          </li>
+          <li>
+            <span class="feature-icon">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 19l7-7 3 3-7 7-3-3z"/><path d="M18 13l-1.5-7.5L2 2l3.5 14.5L13 18l5-5z"/><path d="M2 2l7.586 7.586"/><circle cx="11" cy="11" r="2"/></svg>
+            </span>
+            <span>UI/UX Enthusiast</span>
+          </li>
+          <li>
+            <span class="feature-icon">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="20" x2="18" y2="10"/><line x1="12" y1="20" x2="12" y2="4"/><line x1="6" y1="20" x2="6" y2="14"/></svg>
+            </span>
+            <span>Problem Solver</span>
+          </li>
+        </ul>
+
+        <div class="hero-quick-contact-card">
+          <div class="contact-mini-row">
+            <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+            <a href="mailto:gganesh6099@gmail.com">gganesh6099@gmail.com</a>
+          </div>
+          <div class="contact-mini-row">
+            <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            <span>Dindigul, Tamil Nadu</span>
+          </div>
+        </div>
+
+        <!-- RESUME & CONTACT HERO BUTTONS -->
+        <div class="hero-cta-row">
+          <a href="resume.html" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
+            View Resume
+          </a>
+          <a href="#contact" class="btn btn-outline">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+            Contact Me
+          </a>
+          <a href="Ganesh_A_Resume.pdf" download="Ganesh_A_Resume.pdf" class="btn btn-outline">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+            Download CV
+          </a>
+        </div>
+      </div>
+
+      <!-- Right Profile Photo Area -->
+      <div class="hero-photo-container">
+        <div class="profile-photo-frame">
+          <img src="images/profile.png" alt="A Ganesh - Professional Profile Photo" class="profile-img" loading="eager" />
+          <div class="photo-accent-border"></div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ABOUT ME SECTION (IMAGE 1 - TOP RIGHT SLIDE) -->
   <section class="section about-section" id="about">
     <div class="container">
-      <div class="section-header">
-        <span class="section-label">About Me</span>
-        <h2 class="section-title">Who I Am</h2>
-        <div class="title-underline"></div>
+      <div class="section-title-wrap">
+        <h2 class="section-title">About Me</h2>
+        <div class="section-underline"></div>
       </div>
-      <div class="about-content">
-        <div class="about-card glass-card">
-          <div class="about-icon">🎓</div>
-          <div class="about-text">
-            <p>
-              I'm <strong>A. Ganesh</strong>, a BSc Computer Science student with a strong interest in
-              <strong>Python</strong> and <strong>Machine Learning</strong>. I enjoy exploring how data
-              can be used to build smart, practical applications.
-            </p>
-            <p>
-              As a fresher, I'm actively learning, building projects, and looking for opportunities to
-              apply my skills in real-world scenarios. I believe in writing clean, readable code and
-              continuously improving through practice.
-            </p>
-            <p>
-              My goal is to develop impactful solutions that combine the power of programming with
-              intelligent algorithms — starting with my interest in Python-based ML projects.
-            </p>
-          </div>
-        </div>
-        <div class="about-highlights">
-          <div class="highlight-item">
-            <span class="highlight-icon">🐍</span>
-            <span>Python Programmer</span>
-          </div>
-          <div class="highlight-item">
-            <span class="highlight-icon">🤖</span>
-            <span>ML Enthusiast</span>
-          </div>
-          <div class="highlight-item">
-            <span class="highlight-icon">📚</span>
-            <span>Lifelong Learner</span>
-          </div>
-          <div class="highlight-item">
-            <span class="highlight-icon">💡</span>
-            <span>Problem Solver</span>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
 
-  <!-- ========== SKILLS ========== -->
-  <section class="section skills-section" id="skills">
-    <div class="container">
-      <div class="section-header">
-        <span class="section-label">Skills</span>
-        <h2 class="section-title">What I Work With</h2>
-        <div class="title-underline"></div>
-      </div>
-      <div class="skills-grid">
+      <div class="about-grid">
+        <!-- Main Bio & Details -->
+        <div class="about-main-card card-style">
+          <p class="about-bio">
+            Hi, I'm <strong>A Ganesh</strong>. I'm a <strong>BSc Computer Science</strong> student at <strong>GTN College, Dindigul</strong>. I'm passionate about technology, coding, and solving real-world problems. I enjoy learning new skills and building projects that make an impact.
+          </p>
 
-        <div class="skill-card" data-skill="python">
-          <div class="skill-icon-wrap">
-            <svg viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" class="skill-svg">
-              <linearGradient id="pyGrad1" x1="0%" y1="0%" x2="100%" y2="100%">
-                <stop offset="0%" stop-color="#4B8BBE"/>
-                <stop offset="100%" stop-color="#306998"/>
-              </linearGradient>
-              <linearGradient id="pyGrad2" x1="0%" y1="0%" x2="100%" y2="100%">
-                <stop offset="0%" stop-color="#FFE873"/>
-                <stop offset="100%" stop-color="#FFD43B"/>
-              </linearGradient>
-              <path d="M24.02 4C13.44 4 14.1 8.58 14.1 8.58l.01 4.74H24.2v1.42H9.52S4 14.11 4 24.79c0 10.67 5.9 10.3 5.9 10.3h3.52v-4.95s-.19-5.9 5.8-5.9h9.98s5.6.09 5.6-5.42V9.6S35.69 4 24.02 4zm-5.56 3.21c1.01 0 1.82.82 1.82 1.83s-.81 1.83-1.82 1.83a1.83 1.83 0 0 1-1.82-1.83c0-1.01.82-1.83 1.82-1.83z" fill="url(#pyGrad1)"/>
-              <path d="M24.17 44.17c10.58 0 9.92-4.58 9.92-4.58l-.01-4.74H23.97v-1.42h14.69s5.52.64 5.52-10.04-5.9-10.3-5.9-10.3h-3.52v4.95s.19 5.9-5.8 5.9h-9.98s-5.6-.09-5.6 5.42v9.22s-.85 5.59 10.79 5.59zm5.56-3.21a1.83 1.83 0 0 1-1.82-1.83c0-1.01.81-1.83 1.82-1.83s1.82.82 1.82 1.83-.81 1.83-1.82 1.83z" fill="url(#pyGrad2)"/>
-            </svg>
+          <div class="sub-block-title">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+            Personal Details
           </div>
-          <h3 class="skill-name">Python</h3>
-          <p class="skill-desc">Core programming language for scripting, automation, and data science workflows.</p>
-          <div class="skill-tags">
-            <span class="tag">Scripting</span>
-            <span class="tag">Data Science</span>
-            <span class="tag">Automation</span>
+          <ul class="personal-details-list">
+            <li><span class="detail-label">Name</span> <span class="detail-val">: A Ganesh</span></li>
+            <li><span class="detail-label">Qualification</span> <span class="detail-val">: BSc Computer Science</span></li>
+            <li><span class="detail-label">College</span> <span class="detail-val">: GTN College</span></li>
+            <li><span class="detail-label">City</span> <span class="detail-val">: Dindigul</span></li>
+            <li><span class="detail-label">State</span> <span class="detail-val">: Tamil Nadu</span></li>
+          </ul>
+
+          <div class="sub-block-title">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1 0 2.83 2 2 0 0 1-2.83 0l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-2 2 2 2 0 0 1-2-2v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83 0 2 2 0 0 1 0-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1-2-2 2 2 0 0 1 2-2h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 0-2.83 2 2 0 0 1 2.83 0l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 2-2 2 2 0 0 1 2 2v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 0 2 2 0 0 1 0 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 2 2 2 2 0 0 1-2 2h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg>
+            Skills Overview
           </div>
+          <div class="skills-pills-wrap">
+            <span class="skill-pill">Python</span>
+            <span class="skill-pill">Java</span>
+            <span class="skill-pill">C++</span>
+            <span class="skill-pill">HTML</span>
+            <span class="skill-pill">CSS</span>
+            <span class="skill-pill">JavaScript</span>
+            <span class="skill-pill">MySQL</span>
+            <span class="skill-pill">Git &amp; GitHub</span>
+          </div>
+
+          <div class="sub-block-title">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+            Interests
+          </div>
+          <p class="interests-line">Coding &nbsp;|&nbsp; Web Development &nbsp;|&nbsp; Cyber Security &nbsp;|&nbsp; UI/UX</p>
         </div>
 
-        <div class="skill-card" data-skill="ml">
-          <div class="skill-icon-wrap">
-            <svg viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" class="skill-svg">
-              <defs>
-                <linearGradient id="mlGrad" x1="0%" y1="0%" x2="100%" y2="100%">
-                  <stop offset="0%" stop-color="#f093fb"/>
-                  <stop offset="100%" stop-color="#f5576c"/>
-                </linearGradient>
-              </defs>
-              <circle cx="24" cy="10" r="4" fill="url(#mlGrad)"/>
-              <circle cx="10" cy="30" r="4" fill="url(#mlGrad)"/>
-              <circle cx="38" cy="30" r="4" fill="url(#mlGrad)"/>
-              <circle cx="24" cy="38" r="4" fill="url(#mlGrad)"/>
-              <line x1="24" y1="14" x2="10" y2="26" stroke="#f5576c" stroke-width="2" stroke-linecap="round"/>
-              <line x1="24" y1="14" x2="38" y2="26" stroke="#f5576c" stroke-width="2" stroke-linecap="round"/>
-              <line x1="10" y1="34" x2="24" y2="34" stroke="#f5576c" stroke-width="2" stroke-linecap="round"/>
-              <line x1="38" y1="34" x2="24" y2="34" stroke="#f5576c" stroke-width="2" stroke-linecap="round"/>
-            </svg>
-          </div>
-          <h3 class="skill-name">Machine Learning</h3>
-          <p class="skill-desc">Building predictive models and exploring algorithms to solve real-world problems with data.</p>
-          <div class="skill-tags">
-            <span class="tag">Supervised Learning</span>
-            <span class="tag">Data Analysis</span>
-            <span class="tag">Model Building</span>
-          </div>
-        </div>
-
-      </div>
-    </div>
-  </section>
-
-  <!-- ========== PROJECTS ========== -->
-  <section class="section projects-section" id="projects">
-    <div class="container">
-      <div class="section-header">
-        <span class="section-label">Projects</span>
-        <h2 class="section-title">What I've Built</h2>
-        <div class="title-underline"></div>
-      </div>
-      <div class="projects-grid">
-
-        <div class="project-card">
-          <div class="project-banner">
-            <div class="project-banner-icon">🌙</div>
-            <div class="project-banner-bg"></div>
-          </div>
-          <div class="project-body">
-            <span class="project-badge">Machine Learning</span>
-            <h3 class="project-title">Sleep Quality Predictor</h3>
-            <p class="project-desc">
-              A machine learning project that predicts sleep quality based on input features.
-              <!-- 📝 Replace this placeholder with your actual project description. -->
-              <em class="placeholder-note">[Add your project description here — what data it uses, how it works, and what problem it solves.]</em>
-            </p>
-            <div class="project-tech">
-              <span class="tech-tag">Python</span>
-              <span class="tech-tag">Machine Learning</span>
+        <!-- Right Side Cards: Goal & Quote -->
+        <div class="about-side-cards">
+          <div class="card-style goal-card">
+            <div class="goal-icon">
+              <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/></svg>
             </div>
-            <div class="project-links">
-              <!-- 🔗 Replace # with your actual GitHub repo URL -->
-              <a href="#" class="project-btn project-btn-github" aria-label="GitHub repository">
-                <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M12 2C6.477 2 2 6.484 2 12.021c0 4.428 2.865 8.184 6.839 9.504.5.092.682-.217.682-.482 0-.237-.009-.868-.014-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0 1 12 6.844a9.59 9.59 0 0 1 2.504.337c1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482C19.138 20.2 22 16.447 22 12.021 22 6.484 17.522 2 12 2z"/></svg>
-                GitHub
-              </a>
-              <!-- 🔗 Replace # with your live demo URL if available -->
-              <a href="#" class="project-btn project-btn-demo" aria-label="Live demo">
-                <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M14 3a1 1 0 0 1 1-1h6a1 1 0 0 1 1 1v6a1 1 0 1 1-2 0V5.414l-9.293 9.293a1 1 0 0 1-1.414-1.414L18.586 4H15a1 1 0 0 1-1-1zM3 7a2 2 0 0 1 2-2h5a1 1 0 1 1 0 2H5v12h12v-5a1 1 0 1 1 2 0v5a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V7z"/></svg>
-                Live Demo
-              </a>
+            <h3>Career Goal</h3>
+            <p>To become a skilled software developer and work on innovative projects in the tech industry.</p>
+          </div>
+
+          <div class="card-style quote-card">
+            <span class="quote-mark">&ldquo;</span>
+            <p class="quote-text">Better Code<br>Better Tomorrow</p>
+            <span class="quote-mark quote-mark-close">&rdquo;</span>
+            <div class="quote-laptop-icon">
+              <svg viewBox="0 0 24 24" width="36" height="36" fill="none" stroke="#2563eb" stroke-width="1.5"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M2 20h20"/></svg>
             </div>
           </div>
         </div>
@@ -235,77 +224,679 @@
     </div>
   </section>
 
-  <!-- ========== EDUCATION ========== -->
-  <section class="section education-section" id="education">
+  <!-- EDUCATION & EXPERIENCE SECTION (IMAGE 1 - BOTTOM LEFT SLIDE) -->
+  <section class="section edu-exp-section" id="education">
     <div class="container">
-      <div class="section-header">
-        <span class="section-label">Education</span>
-        <h2 class="section-title">My Learning Journey</h2>
-        <div class="title-underline"></div>
+      <div class="section-title-wrap">
+        <h2 class="section-title">Education &amp; Experience</h2>
+        <div class="section-underline"></div>
       </div>
-      <div class="timeline">
-        <div class="timeline-item">
-          <div class="timeline-dot"></div>
-          <div class="timeline-content glass-card">
-            <div class="edu-icon">🎓</div>
-            <h3 class="edu-degree">BSc Computer Science</h3>
-            <p class="edu-institution">
-              <!-- 📝 Replace with your actual institution name -->
-              <em class="placeholder-note">[Your Institution Name]</em>
-            </p>
-            <p class="edu-period">
-              <!-- 📝 Replace with your actual years -->
-              <em class="placeholder-note">[Year] – [Year or Present]</em>
-            </p>
-            <ul class="edu-highlights">
-              <li>Core subjects: Programming, Data Structures, Algorithms</li>
-              <li>Focus areas: Python, Machine Learning</li>
-              <li>Project: Sleep Quality Predictor</li>
+
+      <div class="edu-exp-container card-style">
+        
+        <!-- Education Item -->
+        <div class="edu-exp-item">
+          <div class="edu-exp-header">
+            <span class="edu-exp-icon">🎓</span>
+            <h3>Education</h3>
+          </div>
+          <div class="edu-exp-body">
+            <span class="timeline-date">2024 – 2027</span>
+            <div class="timeline-details">
+              <h4>BSc Computer Science</h4>
+              <p class="institution">GTN College</p>
+              <p class="location">Dindigul, Tamil Nadu</p>
+            </div>
+          </div>
+        </div>
+
+        <hr class="edu-divider" />
+
+        <!-- Internship Item -->
+        <div class="edu-exp-item">
+          <div class="edu-exp-header">
+            <span class="edu-exp-icon">💼</span>
+            <h3>Internship</h3>
+          </div>
+          <div class="edu-exp-body">
+            <span class="timeline-date">11-05-2026 to 23-05-2026</span>
+            <div class="timeline-details">
+              <h4>Cyber Security</h4>
+              <p class="intern-desc">Hands-on learning in cybersecurity concepts and tools.</p>
+            </div>
+          </div>
+        </div>
+
+        <hr class="edu-divider" />
+
+        <!-- Certifications Item -->
+        <div class="edu-exp-item">
+          <div class="edu-exp-header">
+            <span class="edu-exp-icon">📜</span>
+            <h3>Certifications</h3>
+          </div>
+          <div class="edu-exp-body">
+            <ul class="cert-list">
+              <li>Cybernaut's Tech Trio Course on Python (80%)</li>
+              <li>Cybernaut's Tech Trio Course on C++ (75%)</li>
+              <li>Cybernaut's Tech Trio Course on Java (67%)</li>
+              <li>GTN Arts College UI / UX Design Certification</li>
             </ul>
           </div>
         </div>
+
+        <hr class="edu-divider" />
+
+        <!-- Additional Info Item -->
+        <div class="edu-exp-item">
+          <div class="edu-exp-header">
+            <span class="edu-exp-icon">📋</span>
+            <h3>Additional Info</h3>
+          </div>
+          <div class="edu-exp-body">
+            <p class="add-info-row"><strong>Specialization</strong> : Computer Software Technology</p>
+            <p class="add-info-row"><strong>CV / Resume</strong> : <a href="resume.html" target="_blank" style="color: #0284c7; font-weight: 700; text-decoration: underline;">View & Print Professional Resume (ATS Format) &rarr;</a></p>
+          </div>
+        </div>
+
+        <!-- Handwritten Accent -->
+        <div class="handwritten-accent">
+          Always eager to learn
+        </div>
+
       </div>
     </div>
   </section>
 
-  <!-- ========== CONTACT ========== -->
-  <section class="section contact-section" id="contact">
+  <!-- SKILLS DETAIL SECTION -->
+  <section class="section skills-section" id="skills">
     <div class="container">
-      <div class="section-header">
-        <span class="section-label">Contact</span>
-        <h2 class="section-title">Let's Connect</h2>
-        <div class="title-underline"></div>
-        <p class="section-sub">I'm open to opportunities, collaborations, and conversations. Feel free to reach out!</p>
+      <div class="section-title-wrap">
+        <h2 class="section-title">Technical Expertise</h2>
+        <div class="section-underline"></div>
       </div>
-      <div class="contact-cards">
-        <a href="mailto:gganesh6099@gmail.com" class="contact-card glass-card" aria-label="Send email to gganesh6099@gmail.com">
-          <div class="contact-card-icon">
-            <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" width="32" height="32" aria-hidden="true">
-              <path fill="currentColor" d="M20 4H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2zm0 4.236-8 4.882-8-4.882V6l8 4.882L20 6v2.236z"/>
+
+      <div class="skills-grid-detailed">
+
+        <div class="skill-detail-card card-style">
+          <div class="skill-detail-header">
+            <svg viewBox="0 0 48 48" width="40" height="40">
+              <path d="M24.02 4C13.44 4 14.1 8.58 14.1 8.58l.01 4.74H24.2v1.42H9.52S4 14.11 4 24.79c0 10.67 5.9 10.3 5.9 10.3h3.52v-4.95s-.19-5.9 5.8-5.9h9.98s5.6.09 5.6-5.42V9.6S35.69 4 24.02 4zm-5.56 3.21c1.01 0 1.82.82 1.82 1.83s-.81 1.83-1.82 1.83a1.83 1.83 0 0 1-1.82-1.83c0-1.01.82-1.83 1.82-1.83z" fill="#0284c7"/>
+              <path d="M24.17 44.17c10.58 0 9.92-4.58 9.92-4.58l-.01-4.74H23.97v-1.42h14.69s5.52.64 5.52-10.04-5.9-10.3-5.9-10.3h-3.52v4.95s.19 5.9-5.8 5.9h-9.98s-5.6-.09-5.6 5.42v9.22s-.85 5.59 10.79 5.59zm5.56-3.21a1.83 1.83 0 0 1-1.82-1.83c0-1.01.81-1.83 1.82-1.83s1.82.82 1.82 1.83-.81 1.83-1.82 1.83z" fill="#2563eb"/>
             </svg>
+            <h3>Python &amp; Machine Learning</h3>
           </div>
-          <div class="contact-card-info">
-            <span class="contact-label">Email</span>
-            <span class="contact-value">gganesh6099@gmail.com</span>
+          <p>Core programming language for data analysis, machine learning model building, and algorithmic problem solving.</p>
+          <div class="skill-tags">
+            <span>Python 3</span><span>Scikit-Learn</span><span>Pandas</span><span>ML Algorithms</span>
           </div>
-          <span class="contact-arrow">→</span>
-        </a>
+        </div>
+
+        <div class="skill-detail-card card-style">
+          <div class="skill-detail-header">
+            <svg viewBox="0 0 24 24" width="36" height="36" fill="none" stroke="#0284c7" stroke-width="2"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+            <h3>Web Development</h3>
+          </div>
+          <p>Building clean, responsive, user-friendly websites using modern web standards and design principles.</p>
+          <div class="skill-tags">
+            <span>HTML5</span><span>CSS3</span><span>JavaScript</span><span>Responsive UI</span>
+          </div>
+        </div>
+
+        <div class="skill-detail-card card-style">
+          <div class="skill-detail-header">
+            <svg viewBox="0 0 24 24" width="36" height="36" fill="none" stroke="#0284c7" stroke-width="2"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+            <h3>Cyber Security &amp; Tools</h3>
+          </div>
+          <p>Understanding security concepts, vulnerability assessment tools, network security, and Linux administration.</p>
+          <div class="skill-tags">
+            <span>Networking</span><span>Security Tools</span><span>Linux</span><span>Git &amp; GitHub</span>
+          </div>
+        </div>
+
       </div>
     </div>
   </section>
 
-  <!-- ========== FOOTER ========== -->
-  <footer class="footer">
+  <!-- DEDICATED RESUME SECTION -->
+  <section class="section resume-section" id="resume">
     <div class="container">
-      <div class="footer-content">
-        <a href="#home" class="footer-logo">
-          <span class="logo-bracket">&lt;</span>AG<span class="logo-bracket">/&gt;</span>
-        </a>
-        <p class="footer-copy">&copy; <span id="footerYear"></span> A. Ganesh. All rights reserved.</p>
-        <a href="#home" class="back-to-top" aria-label="Back to top">↑</a>
+      <div class="section-title-wrap">
+        <h2 class="section-title">Resume &amp; Curriculum Vitae</h2>
+        <div class="section-underline"></div>
+        <p class="section-subtitle-text">My official ATS-optimized resume detailing my education, technical skills, projects, and qualifications.</p>
       </div>
+
+      <div class="resume-card-box card-style">
+        <div class="resume-card-icon">
+          <svg viewBox="0 0 24 24" width="48" height="48" fill="none" stroke="#0284c7" stroke-width="1.8">
+            <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/>
+            <polyline points="14 2 14 8 20 8"/>
+            <line x1="16" y1="13" x2="8" y2="13"/>
+            <line x1="16" y1="17" x2="8" y2="17"/>
+            <polyline points="10 9 9 9 8 9"/>
+          </svg>
+        </div>
+        <div class="resume-card-info">
+          <span class="resume-badge">ATS Formatted &bull; PDF &amp; Online View</span>
+          <h3>A Ganesh &bull; Official Professional Resume</h3>
+          <p>B.Sc. Computer Science Graduate | Entry-Level Software Developer &bull; Python &bull; Web &bull; UI/UX</p>
+        </div>
+        <div class="resume-card-actions">
+          <a href="resume.html" target="_blank" rel="noopener noreferrer" class="btn-resume-view">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
+            View Resume Online
+          </a>
+          <a href="Ganesh_A_Resume.pdf" download="Ganesh_A_Resume.pdf" class="btn-resume-download">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+            Download PDF Resume
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CERTIFICATES & ACHIEVEMENTS SECTION -->
+  <section class="section certificates-section" id="certificates">
+    <div class="container">
+      <div class="section-title-wrap">
+        <h2 class="section-title">Certifications &amp; Achievements</h2>
+        <div class="section-underline"></div>
+        <p class="section-subtitle-text">Official government certifications, skill development programs, and technical achievements.</p>
+      </div>
+
+      <!-- Category Filter Tabs -->
+      <div class="cert-filter-wrap">
+        <button type="button" class="cert-filter-btn active" data-filter="featured">
+          Featured Certifications (3)
+        </button>
+        <button type="button" class="cert-filter-btn" data-filter="all">
+          All Credentials (7)
+        </button>
+        <button type="button" class="cert-filter-btn" data-filter="courses">
+          Course Certificates (4)
+        </button>
+      </div>
+
+      <div class="certificates-grid" id="certificatesGrid">
+
+        <!-- ================= NEW CERTIFICATE 1: Government Technical Examination ================= -->
+        <div class="certificate-card card-style cert-card-featured" data-category="featured">
+          <div class="cert-img-container" data-cert-src="certificates/cert-typewriting-english.jpg" data-cert-title="Junior Grade Typewriting English" data-cert-issuer="Government of Tamil Nadu, Department of Technical Education" data-cert-meta="First Class (30 WPM) • February 2022 • Reg: 222303466" data-cert-badge="Government Certified • First Class" role="button" tabindex="0" title="Click to view full certificate">
+            <img src="certificates/cert-typewriting-english.jpg" alt="Junior Grade Typewriting English Certificate" class="cert-img" loading="lazy" />
+            <span class="cert-score-badge badge-first-class">First Class • 30 WPM</span>
+            <div class="cert-hover-hint">
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg>
+              <span>View Fullscreen</span>
+            </div>
+          </div>
+          <div class="cert-body">
+            <span class="cert-org-tag">Govt. of Tamil Nadu • DOTE</span>
+            <h3 class="cert-card-title">Junior Grade Typewriting English</h3>
+            <p class="cert-course-name">Government Technical Examination in Commerce Subjects</p>
+            <p class="cert-desc-text">Awarded First Class in Junior Grade English Typewriting with a verified speed of 30 Words Per Minute by the Directorate of Technical Education, Chennai.</p>
+            <div class="cert-meta-info">
+              <span class="cert-meta-item">
+                <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+                February 2022
+              </span>
+              <span class="cert-meta-item cert-id-text">Reg: 222303466</span>
+            </div>
+            <div class="cert-actions">
+              <button type="button" class="btn-view-cert" data-cert-src="certificates/cert-typewriting-english.jpg" data-cert-title="Junior Grade Typewriting English" data-cert-issuer="Government of Tamil Nadu, Department of Technical Education" data-cert-meta="First Class (30 WPM) • February 2022 • Reg: 222303466" data-cert-badge="Government Certified • First Class">
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
+                View Certificate
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- ================= NEW CERTIFICATE 2: Idea to MVP ================= -->
+        <div class="certificate-card card-style cert-card-featured" data-category="featured">
+          <div class="cert-img-container" data-cert-src="certificates/cert-idea-to-mvp.jpg" data-cert-title="Idea to MVP" data-cert-issuer="G.T.N. Arts College (Autonomous), Dindigul" data-cert-meta="Certificate of Participation • 02 to 10 September 2026" data-cert-badge="Skill Development • SDTP-26" role="button" tabindex="0" title="Click to view full certificate">
+            <img src="certificates/cert-idea-to-mvp.jpg" alt="Idea to MVP Certificate - G.T.N. Arts College" class="cert-img" loading="lazy" />
+            <span class="cert-score-badge badge-sdtp">Participation • SDTP-26</span>
+            <div class="cert-hover-hint">
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg>
+              <span>View Fullscreen</span>
+            </div>
+          </div>
+          <div class="cert-body">
+            <span class="cert-org-tag">G.T.N. Arts College (Autonomous)</span>
+            <h3 class="cert-card-title">Idea to MVP</h3>
+            <p class="cert-course-name">One Week Skill Development Training Program (SDTP-26)</p>
+            <p class="cert-desc-text">Participated in an intensive one-week hands-on training program organized by the Skill Development Cell on rapid product ideation, validation, and building MVPs.</p>
+            <div class="cert-meta-info">
+              <span class="cert-meta-item">
+                <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+                02 Sep 2026 – 10 Sep 2026
+              </span>
+              <span class="cert-meta-item cert-id-text">Department: CS</span>
+            </div>
+            <div class="cert-actions">
+              <button type="button" class="btn-view-cert" data-cert-src="certificates/cert-idea-to-mvp.jpg" data-cert-title="Idea to MVP" data-cert-issuer="G.T.N. Arts College (Autonomous), Dindigul" data-cert-meta="Certificate of Participation • 02 to 10 September 2026" data-cert-badge="Skill Development • SDTP-26">
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
+                View Certificate
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- ================= NEW CERTIFICATE 3: AI for Everyone ================= -->
+        <div class="certificate-card card-style cert-card-featured" data-category="featured">
+          <div class="cert-img-container" data-cert-src="certificates/cert-ai-for-everyone.jpg" data-cert-title="AI for Everyone" data-cert-issuer="G.T.N. Arts College (Autonomous), Dindigul" data-cert-meta="Certificate of Participation • 02 to 10 September 2026" data-cert-badge="Skill Development • SDTP-26" role="button" tabindex="0" title="Click to view full certificate">
+            <img src="certificates/cert-ai-for-everyone.jpg" alt="AI for Everyone Certificate - G.T.N. Arts College" class="cert-img" loading="lazy" />
+            <span class="cert-score-badge badge-sdtp">Participation • SDTP-26</span>
+            <div class="cert-hover-hint">
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg>
+              <span>View Fullscreen</span>
+            </div>
+          </div>
+          <div class="cert-body">
+            <span class="cert-org-tag">G.T.N. Arts College (Autonomous)</span>
+            <h3 class="cert-card-title">AI for Everyone</h3>
+            <p class="cert-course-name">One Week Skill Development Training Program (SDTP-26)</p>
+            <p class="cert-desc-text">Completed a one-week specialized skill development program covering foundational concepts of Artificial Intelligence, real-world workflows, and modern AI tools.</p>
+            <div class="cert-meta-info">
+              <span class="cert-meta-item">
+                <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+                02 Sep 2026 – 10 Sep 2026
+              </span>
+              <span class="cert-meta-item cert-id-text">Department: B.Sc (CS)</span>
+            </div>
+            <div class="cert-actions">
+              <button type="button" class="btn-view-cert" data-cert-src="certificates/cert-ai-for-everyone.jpg" data-cert-title="AI for Everyone" data-cert-issuer="G.T.N. Arts College (Autonomous), Dindigul" data-cert-meta="Certificate of Participation • 02 to 10 September 2026" data-cert-badge="Skill Development • SDTP-26">
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
+                View Certificate
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- ================= COURSE CERTIFICATE 1: Python ================= -->
+        <div class="certificate-card card-style cert-card-course" data-category="courses" style="display: none;">
+          <div class="cert-img-container" data-cert-src="certificates/2 certificate.png" data-cert-title="Python Programming" data-cert-issuer="Cybernaut" data-cert-meta="Score: 80% • 30/04/2026 • ID: CNTTPY02600021" data-cert-badge="Cybernaut • 80%" role="button" tabindex="0" title="Click to view full certificate">
+            <img src="certificates/2 certificate.png" alt="Python Certificate Preview" class="cert-img" loading="lazy" />
+            <span class="cert-score-badge">Score: 80%</span>
+            <div class="cert-hover-hint">
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg>
+              <span>View Fullscreen</span>
+            </div>
+          </div>
+          <div class="cert-body">
+            <span class="cert-org-tag">Cybernaut</span>
+            <h3 class="cert-card-title">Python Programming</h3>
+            <p class="cert-course-name">Cybernaut's Tech Trio Course on Python</p>
+            <p class="cert-desc-text">Comprehensive course covering core Python, data structures, algorithms, and practical programming fundamentals.</p>
+            <div class="cert-meta-info">
+              <span class="cert-meta-item">
+                <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+                30/04/2026
+              </span>
+              <span class="cert-meta-item cert-id-text">ID: CNTTPY02600021</span>
+            </div>
+            <div class="cert-actions">
+              <button type="button" class="btn-view-cert" data-cert-src="certificates/2 certificate.png" data-cert-title="Python Programming" data-cert-issuer="Cybernaut" data-cert-meta="Score: 80% • 30/04/2026 • ID: CNTTPY02600021" data-cert-badge="Cybernaut • 80%">
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
+                View Certificate
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- ================= COURSE CERTIFICATE 2: C++ ================= -->
+        <div class="certificate-card card-style cert-card-course" data-category="courses" style="display: none;">
+          <div class="cert-img-container" data-cert-src="certificates/Ganesh A_Certificate.png" data-cert-title="C++ Programming" data-cert-issuer="Cybernaut" data-cert-meta="Score: 75% • 14/02/2026 • ID: CNTTCPP02600021" data-cert-badge="Cybernaut • 75%" role="button" tabindex="0" title="Click to view full certificate">
+            <img src="certificates/Ganesh A_Certificate.png" alt="C++ Certificate Preview" class="cert-img" loading="lazy" />
+            <span class="cert-score-badge">Score: 75%</span>
+            <div class="cert-hover-hint">
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg>
+              <span>View Fullscreen</span>
+            </div>
+          </div>
+          <div class="cert-body">
+            <span class="cert-org-tag">Cybernaut</span>
+            <h3 class="cert-card-title">C++ Programming</h3>
+            <p class="cert-course-name">Cybernaut's Tech Trio Course on C++</p>
+            <p class="cert-desc-text">In-depth exploration of Object-Oriented Programming (OOP), pointers, memory management, and Standard Template Library.</p>
+            <div class="cert-meta-info">
+              <span class="cert-meta-item">
+                <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+                14/02/2026
+              </span>
+              <span class="cert-meta-item cert-id-text">ID: CNTTCPP02600021</span>
+            </div>
+            <div class="cert-actions">
+              <button type="button" class="btn-view-cert" data-cert-src="certificates/Ganesh A_Certificate.png" data-cert-title="C++ Programming" data-cert-issuer="Cybernaut" data-cert-meta="Score: 75% • 14/02/2026 • ID: CNTTCPP02600021" data-cert-badge="Cybernaut • 75%">
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
+                View Certificate
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- ================= COURSE CERTIFICATE 3: Java ================= -->
+        <div class="certificate-card card-style cert-card-course" data-category="courses" style="display: none;">
+          <div class="cert-img-container" data-cert-src="certificates/3 certificate.png" data-cert-title="Java Programming" data-cert-issuer="Cybernaut" data-cert-meta="Score: 67% • 24/03/2026 • ID: CNTTJV02600021" data-cert-badge="Cybernaut • 67%" role="button" tabindex="0" title="Click to view full certificate">
+            <img src="certificates/3 certificate.png" alt="Java Certificate Preview" class="cert-img" loading="lazy" />
+            <span class="cert-score-badge">Score: 67%</span>
+            <div class="cert-hover-hint">
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg>
+              <span>View Fullscreen</span>
+            </div>
+          </div>
+          <div class="cert-body">
+            <span class="cert-org-tag">Cybernaut</span>
+            <h3 class="cert-card-title">Java Programming</h3>
+            <p class="cert-course-name">Cybernaut's Tech Trio Course on Java</p>
+            <p class="cert-desc-text">Core Java concepts, classes, inheritance, polymorphism, exception handling, and collections framework.</p>
+            <div class="cert-meta-info">
+              <span class="cert-meta-item">
+                <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+                24/03/2026
+              </span>
+              <span class="cert-meta-item cert-id-text">ID: CNTTJV02600021</span>
+            </div>
+            <div class="cert-actions">
+              <button type="button" class="btn-view-cert" data-cert-src="certificates/3 certificate.png" data-cert-title="Java Programming" data-cert-issuer="Cybernaut" data-cert-meta="Score: 67% • 24/03/2026 • ID: CNTTJV02600021" data-cert-badge="Cybernaut • 67%">
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
+                View Certificate
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- ================= COURSE CERTIFICATE 4: UI/UX Design ================= -->
+        <div class="certificate-card card-style cert-card-course" data-category="courses" style="display: none;">
+          <div class="cert-img-container" data-cert-src="certificates/GANESH_UIUX.png" data-cert-title="UI / UX Design" data-cert-issuer="GTN Arts College" data-cert-meta="04/05/2026 – 14/05/2026 • Reg: 24UCSC014" data-cert-badge="GTN Arts • Verified" role="button" tabindex="0" title="Click to view full certificate">
+            <img src="certificates/GANESH_UIUX.png" alt="UI/UX Design Certificate Preview" class="cert-img" loading="lazy" />
+            <span class="cert-score-badge cert-badge-verified">Verified</span>
+            <div class="cert-hover-hint">
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg>
+              <span>View Fullscreen</span>
+            </div>
+          </div>
+          <div class="cert-body">
+            <span class="cert-org-tag">GTN Arts College</span>
+            <h3 class="cert-card-title">UI / UX Design</h3>
+            <p class="cert-course-name">UI / UX Design Certificate Course</p>
+            <p class="cert-desc-text">Practical training in user-centered design principles, wireframing, high-fidelity prototyping, and design systems in Figma.</p>
+            <div class="cert-meta-info">
+              <span class="cert-meta-item">
+                <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+                04/05/2026 - 14/05/2026
+              </span>
+              <span class="cert-meta-item cert-id-text">Reg: 24UCSC014</span>
+            </div>
+            <div class="cert-actions">
+              <button type="button" class="btn-view-cert" data-cert-src="certificates/GANESH_UIUX.png" data-cert-title="UI / UX Design" data-cert-issuer="GTN Arts College" data-cert-meta="04/05/2026 – 14/05/2026 • Reg: 24UCSC014" data-cert-badge="GTN Arts • Verified">
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
+                View Certificate
+              </button>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS SECTION (IMAGE 1 - BOTTOM RIGHT SLIDE) -->
+  <section class="section projects-section" id="projects">
+    <div class="container">
+      <div class="section-title-wrap">
+        <h2 class="section-title">Projects</h2>
+        <div class="section-underline"></div>
+      </div>
+
+      <div class="projects-list">
+
+        <!-- Project 1: Sleep Quality Predictor (User's Existing Featured Project) -->
+        <div class="project-item card-style">
+          <div class="project-icon-box bg-blue-soft">
+            🌙
+          </div>
+          <div class="project-info">
+            <div class="project-header-row">
+              <h3>Sleep Quality Predictor</h3>
+              <span class="project-category-badge">Machine Learning &bull; Featured</span>
+            </div>
+            <p class="project-description">
+              A machine learning project built with Python that predicts sleep quality based on physical activity levels, stress metrics, and daily lifestyle features.
+            </p>
+            <div class="project-tags">
+              <span>Python</span><span>Machine Learning</span><span>Scikit-Learn</span><span>Pandas</span>
+            </div>
+          </div>
+          <div class="project-action">
+            <a href="https://github.com/gganesh6099-gif" target="_blank" rel="noopener noreferrer" class="btn-github-link">
+              GitHub &rarr;
+            </a>
+          </div>
+        </div>
+
+        <!-- Project 2: IMDb Movie Rating Scraper (Image 1 reference) -->
+        <div class="project-item card-style">
+          <div class="project-icon-box bg-yellow-soft">
+            <span class="imdb-text">IMDb</span>
+          </div>
+          <div class="project-info">
+            <div class="project-header-row">
+              <h3>IMDb Movie Rating Scraper</h3>
+              <span class="project-category-badge">Python + Selenium &bull; Internship / Learning Project</span>
+            </div>
+            <p class="project-description">
+              Built a web scraper to extract top 250 movies from IMDb. Used Selenium for web automation, pandas for data handling, and exported the results to a CSV file.
+            </p>
+            <div class="project-tags">
+              <span>Python</span><span>Selenium</span><span>Pandas</span><span>CSV</span>
+            </div>
+          </div>
+          <div class="project-action">
+            <a href="https://github.com/gganesh6099-gif" target="_blank" rel="noopener noreferrer" class="btn-github-link">
+              GitHub &rarr;
+            </a>
+          </div>
+        </div>
+
+        <!-- Project 3: Cyber Security Learning (Image 1 reference) -->
+        <div class="project-item card-style">
+          <div class="project-icon-box bg-shield-soft">
+            <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="#0284c7" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+          </div>
+          <div class="project-info">
+            <div class="project-header-row">
+              <h3>Cyber Security Learning</h3>
+              <span class="project-category-badge">Hands-on Practice &bull; Internship</span>
+            </div>
+            <p class="project-description">
+              Learned about security concepts, tools, and real-world scenarios in cybersecurity through hands-on practice.
+            </p>
+            <div class="project-tags">
+              <span>Networking</span><span>Security Tools</span><span>Linux</span>
+            </div>
+          </div>
+          <div class="project-action">
+            <a href="https://github.com/gganesh6099-gif" target="_blank" rel="noopener noreferrer" class="btn-github-link">
+              GitHub &rarr;
+            </a>
+          </div>
+        </div>
+
+        <!-- Project 4: Portfolio Website (Image 1 reference) -->
+        <div class="project-item card-style">
+          <div class="project-icon-box bg-code-soft">
+            &lt;/&gt;
+          </div>
+          <div class="project-info">
+            <div class="project-header-row">
+              <h3>Portfolio Website</h3>
+              <span class="project-category-badge">Web Development &bull; Personal Project</span>
+            </div>
+            <p class="project-description">
+              Created a personal portfolio website to showcase my skills, projects, and professional profile with clean design and responsiveness.
+            </p>
+            <div class="project-tags">
+              <span>HTML</span><span>CSS</span><span>JavaScript</span>
+            </div>
+          </div>
+          <div class="project-action">
+            <a href="https://github.com/gganesh6099-gif" target="_blank" rel="noopener noreferrer" class="btn-github-link">
+              GitHub &rarr;
+            </a>
+          </div>
+        </div>
+
+        <!-- Project 5: Cloud Project (Image 1 reference) -->
+        <div class="project-item card-style">
+          <div class="project-icon-box bg-cloud-soft">
+            ☁️
+          </div>
+          <div class="project-info">
+            <div class="project-header-row">
+              <h3>Cloud Project</h3>
+              <span class="project-category-badge">UI/UX &bull; College Event</span>
+            </div>
+            <p class="project-description">
+              Designed a creative cloud-based project with attractive visuals and simple user flow for college event demonstration.
+            </p>
+            <div class="project-tags">
+              <span>Figma</span><span>UI/UX</span><span>Design</span>
+            </div>
+          </div>
+          <div class="project-action">
+            <a href="https://github.com/gganesh6099-gif" target="_blank" rel="noopener noreferrer" class="btn-github-link">
+              GitHub &rarr;
+            </a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT SECTION (IMAGE 2 - RIGHT PANEL) -->
+  <section class="section contact-section" id="contact">
+    <!-- Wave Shapes -->
+    <div class="wave-top-left-contact">
+      <svg viewBox="0 0 500 500" preserveAspectRatio="none">
+        <path d="M0,0 L500,0 C350,120 250,220 0,300 Z" fill="#0f2537"/>
+        <path d="M0,0 L420,0 C300,100 200,180 0,250 Z" fill="#0284c7" opacity="0.25"/>
+      </svg>
+    </div>
+    <div class="wave-bottom-right-contact">
+      <svg viewBox="0 0 500 500" preserveAspectRatio="none">
+        <path d="M500,500 L0,500 C150,380 250,280 500,180 Z" fill="#0f2537"/>
+        <path d="M500,500 L60,500 C190,400 290,300 500,220 Z" fill="#2563eb" opacity="0.3"/>
+      </svg>
+    </div>
+
+    <div class="dot-grid dot-grid-contact-tr"></div>
+
+    <div class="container contact-container">
+      
+      <div class="contact-header-wrap">
+        <span class="sub-label">GET IN TOUCH</span>
+        <h2 class="contact-title">Contact Me</h2>
+        <p class="contact-sub">
+          Feel free to reach out to me for opportunities, collaborations or just to say hello!
+        </p>
+      </div>
+
+      <div class="contact-card-list">
+        
+        <!-- Email -->
+        <a href="mailto:gganesh6099@gmail.com" class="contact-item card-style">
+          <div class="contact-icon-circle">
+            <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+          </div>
+          <div class="contact-text-box">
+            <span class="c-label">Email</span>
+            <span class="c-val">gganesh6099@gmail.com</span>
+          </div>
+        </a>
+
+        <!-- GitHub -->
+        <a href="https://github.com/gganesh6099-gif" target="_blank" rel="noopener noreferrer" class="contact-item card-style">
+          <div class="contact-icon-circle">
+            <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor"><path d="M12 2C6.477 2 2 6.484 2 12.021c0 4.428 2.865 8.184 6.839 9.504.5.092.682-.217.682-.482 0-.237-.009-.868-.014-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0 1 12 6.844a9.59 9.59 0 0 1 2.504.337c1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482C19.138 20.2 22 16.447 22 12.021 22 6.484 17.522 2 12 2z"/></svg>
+          </div>
+          <div class="contact-text-box">
+            <span class="c-label">GitHub</span>
+            <span class="c-val">github.com/gganesh6099-gif</span>
+          </div>
+        </a>
+
+        <!-- LinkedIn -->
+        <a href="https://www.linkedin.com/in/a-ganesh-2b4816409" target="_blank" rel="noopener noreferrer" class="contact-item card-style">
+          <div class="contact-icon-circle">
+            <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor"><path d="M19 3A2 2 0 0 1 21 5V19A2 2 0 0 1 19 21H5A2 2 0 0 1 3 19V5A2 2 0 0 1 5 3H19M18.5 18.5V13.2A3.26 3.26 0 0 0 15.24 9.94C14.39 9.94 13.4 10.46 12.92 11.24V10.13H10.13V18.5H12.92V13.57C12.92 12.8 13.54 12.17 14.31 12.17A1.4 1.4 0 0 1 15.71 13.57V18.5H18.5M6.88 8.56A1.68 1.68 0 0 0 8.56 6.88C8.56 5.95 7.81 5.19 6.88 5.19A1.69 1.69 0 0 0 5.19 6.88C5.19 7.81 5.95 8.56 6.88 8.56M8.27 18.5V10.13H5.5V18.5H8.27Z"/></svg>
+          </div>
+          <div class="contact-text-box">
+            <span class="c-label">LinkedIn</span>
+            <span class="c-val">linkedin.com/in/a-ganesh-2b4816409</span>
+          </div>
+        </a>
+
+        <!-- Location -->
+        <div class="contact-item card-style">
+          <div class="contact-icon-circle">
+            <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+          </div>
+          <div class="contact-text-box">
+            <span class="c-label">Location</span>
+            <span class="c-val">Dindigul, Tamil Nadu</span>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Bottom Handwritten Note with Paper Plane Accent -->
+      <div class="contact-handwritten-note">
+        <p class="note-text">Let's create something amazing together!</p>
+        <div class="paper-plane-icon">
+          <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="#0284c7" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M22 2L11 13"/>
+            <path d="M22 2l-7 20-4-9-9-4 20-7z"/>
+          </svg>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer-content">
+      <p class="footer-copy">&copy; <span id="footerYear"></span> A. Ganesh (கணேஷ்). All rights reserved.</p>
+      <a href="#welcome" class="back-to-top" aria-label="Back to top">↑</a>
     </div>
   </footer>
+
+  <!-- CERTIFICATE LIGHTBOX MODAL DIALOG -->
+  <div class="cert-modal" id="certModal" role="dialog" aria-modal="true" aria-labelledby="modalCertTitle" aria-hidden="true">
+    <div class="cert-modal-backdrop" id="certModalBackdrop"></div>
+    <div class="cert-modal-container">
+      <div class="cert-modal-dialog">
+        <button type="button" class="cert-modal-close" id="certModalClose" aria-label="Close certificate preview">&times;</button>
+        <div class="cert-modal-header">
+          <span class="cert-modal-badge" id="modalCertBadge">Verified Credential</span>
+          <h3 class="cert-modal-title" id="modalCertTitle">Certificate Preview</h3>
+          <p class="cert-modal-issuer" id="modalCertIssuer">Issuing Institution</p>
+        </div>
+        <div class="cert-modal-body">
+          <img src="" alt="Full Certificate View" id="modalCertImg" class="cert-modal-img" />
+        </div>
+        <div class="cert-modal-footer">
+          <p class="cert-modal-desc" id="modalCertDesc"></p>
+          <a href="" target="_blank" rel="noopener noreferrer" id="modalCertOpenOriginal" class="btn-modal-open">
+            <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+            Open Full Size
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
 
   <script src="script.js"></script>
 </body>

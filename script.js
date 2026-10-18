@@ -1,34 +1,39 @@
 /* =============================================================
-   A. GANESH PORTFOLIO — script.js
+   GANESH PORTFOLIO — script.js
    ============================================================= */
 
-/* ── 1. Navbar: add scrolled class + active link highlight ── */
-(function initNavbar() {
-  const navbar    = document.getElementById('navbar');
-  const navLinks  = document.querySelectorAll('.nav-link');
-  const sections  = document.querySelectorAll('section[id]');
+(function initPortfolio() {
+  const navbar = document.getElementById('navbar');
   const navToggle = document.getElementById('navToggle');
   const navLinksContainer = document.getElementById('navLinks');
+  const navLinks = document.querySelectorAll('.nav-link');
+  const sections = document.querySelectorAll('section[id]');
+  const yearEl = document.getElementById('footerYear');
 
-  // Sticky navbar shadow on scroll
-  window.addEventListener('scroll', () => {
+  // 1. Dynamic Footer Year
+  if (yearEl) {
+    yearEl.textContent = new Date().getFullYear();
+  }
+
+  // 2. Scroll behavior (Navbar shadow & active section highlight)
+  function handleScroll() {
     if (window.scrollY > 20) {
       navbar.classList.add('scrolled');
     } else {
       navbar.classList.remove('scrolled');
     }
-    highlightActiveLink();
-  }, { passive: true });
 
-  // Highlight nav link matching current section
-  function highlightActiveLink() {
     let current = '';
+    const scrollPos = window.scrollY + 140;
+
     sections.forEach(section => {
-      const sectionTop = section.offsetTop - 90;
-      if (window.scrollY >= sectionTop) {
+      const top = section.offsetTop;
+      const height = section.offsetHeight;
+      if (scrollPos >= top && scrollPos < top + height) {
         current = section.getAttribute('id');
       }
     });
+
     navLinks.forEach(link => {
       link.classList.remove('active');
       if (link.getAttribute('href') === '#' + current) {
@@ -37,106 +42,153 @@
     });
   }
 
-  // Mobile hamburger toggle
-  navToggle.addEventListener('click', () => {
-    const isOpen = navToggle.classList.toggle('open');
-    navLinksContainer.classList.toggle('open', isOpen);
-    navToggle.setAttribute('aria-expanded', String(isOpen));
-  });
+  window.addEventListener('scroll', handleScroll, { passive: true });
+  handleScroll();
 
-  // Close mobile menu when a link is clicked
-  navLinks.forEach(link => {
-    link.addEventListener('click', () => {
-      navToggle.classList.remove('open');
-      navLinksContainer.classList.remove('open');
-      navToggle.setAttribute('aria-expanded', 'false');
+  // 3. Mobile Navigation Menu Toggle
+  if (navToggle && navLinksContainer) {
+    navToggle.addEventListener('click', () => {
+      const isOpen = navToggle.classList.toggle('open');
+      navLinksContainer.classList.toggle('open', isOpen);
+      navToggle.setAttribute('aria-expanded', String(isOpen));
     });
-  });
-})();
 
-
-/* ── 2. Scroll Reveal Animation ── */
-(function initScrollReveal() {
-  const revealElements = document.querySelectorAll(
-    '.skill-card, .project-card, .about-card, .highlight-item, ' +
-    '.timeline-content, .contact-card, .section-header'
-  );
-
-  // Add reveal class to each element
-  revealElements.forEach((el, i) => {
-    el.classList.add('reveal');
-    // Add staggered delay for grid items
-    const parent = el.parentElement;
-    if (parent) {
-      const siblings = [...parent.children].filter(c => c === el || c.classList.contains(el.classList[0]));
-      const idx = siblings.indexOf(el);
-      if (idx === 1) el.classList.add('reveal-delay-1');
-      if (idx === 2) el.classList.add('reveal-delay-2');
-      if (idx === 3) el.classList.add('reveal-delay-3');
-    }
-  });
-
-  // Intersection Observer
-  const observer = new IntersectionObserver(
-    (entries) => {
-      entries.forEach(entry => {
-        if (entry.isIntersecting) {
-          entry.target.classList.add('visible');
-          observer.unobserve(entry.target); // animate only once
-        }
+    navLinks.forEach(link => {
+      link.addEventListener('click', () => {
+        navToggle.classList.remove('open');
+        navLinksContainer.classList.remove('open');
+        navToggle.setAttribute('aria-expanded', 'false');
       });
-    },
-    { threshold: 0.12, rootMargin: '0px 0px -40px 0px' }
-  );
+    });
+  }
 
-  revealElements.forEach(el => observer.observe(el));
-})();
-
-
-/* ── 3. Footer year ── */
-(function setFooterYear() {
-  const yearEl = document.getElementById('footerYear');
-  if (yearEl) yearEl.textContent = new Date().getFullYear();
-})();
-
-
-/* ── 4. Smooth scroll polyfill for older browsers ── */
-(function smoothScrollPolyfill() {
+  // 4. Smooth Anchor Link Scrolling
   document.querySelectorAll('a[href^="#"]').forEach(anchor => {
     anchor.addEventListener('click', function (e) {
       const href = this.getAttribute('href');
-      if (href === '#') return;
+      if (!href || href === '#') return;
+
       const target = document.querySelector(href);
       if (target) {
         e.preventDefault();
-        const navHeight = parseInt(
-          getComputedStyle(document.documentElement).getPropertyValue('--nav-height'),
-          10
-        ) || 70;
-        const top = target.getBoundingClientRect().top + window.scrollY - navHeight;
-        window.scrollTo({ top, behavior: 'smooth' });
+        const navHeight = 70;
+        const targetTop = target.getBoundingClientRect().top + window.scrollY - navHeight;
+
+        window.scrollTo({
+          top: targetTop,
+          behavior: 'smooth'
+        });
       }
     });
   });
-})();
 
+  // 5. Certificate Lightbox Modal & Category Filters
+  function initCertificates() {
+    const modal = document.getElementById('certModal');
+    const modalImg = document.getElementById('modalCertImg');
+    const modalTitle = document.getElementById('modalCertTitle');
+    const modalIssuer = document.getElementById('modalCertIssuer');
+    const modalDesc = document.getElementById('modalCertDesc');
+    const modalBadge = document.getElementById('modalCertBadge');
+    const modalOpenOriginal = document.getElementById('modalCertOpenOriginal');
+    const modalClose = document.getElementById('certModalClose');
+    const modalBackdrop = document.getElementById('certModalBackdrop');
 
-/* ── 5. Skill card tilt effect (subtle 3D on hover) ── */
-(function initTilt() {
-  const cards = document.querySelectorAll('.skill-card, .project-card');
-  cards.forEach(card => {
-    card.addEventListener('mousemove', e => {
-      const rect  = card.getBoundingClientRect();
-      const x     = e.clientX - rect.left;
-      const y     = e.clientY - rect.top;
-      const cx    = rect.width  / 2;
-      const cy    = rect.height / 2;
-      const rotX  = ((y - cy) / cy) * -6; // max 6deg
-      const rotY  = ((x - cx) / cx) *  6;
-      card.style.transform = `perspective(800px) rotateX(${rotX}deg) rotateY(${rotY}deg) translateY(-6px)`;
+    if (!modal || !modalImg) return;
+
+    function openModal(data) {
+      modalImg.src = data.src || '';
+      modalTitle.textContent = data.title || 'Certificate Preview';
+      modalIssuer.textContent = data.issuer || '';
+      modalDesc.textContent = data.desc || '';
+      modalBadge.textContent = data.badge || 'Verified Credential';
+      if (modalOpenOriginal) {
+        modalOpenOriginal.href = data.src || '#';
+      }
+
+      modal.classList.add('active');
+      modal.setAttribute('aria-hidden', 'false');
+      document.body.style.overflow = 'hidden';
+    }
+
+    function closeModal() {
+      modal.classList.remove('active');
+      modal.setAttribute('aria-hidden', 'true');
+      document.body.style.overflow = '';
+      if (modalImg) modalImg.src = '';
+    }
+
+    // Trigger on "View Certificate" button click
+    document.querySelectorAll('.btn-view-cert').forEach(btn => {
+      btn.addEventListener('click', (e) => {
+        e.preventDefault();
+        openModal({
+          src: btn.getAttribute('data-cert-src'),
+          title: btn.getAttribute('data-cert-title'),
+          issuer: btn.getAttribute('data-cert-issuer'),
+          desc: btn.getAttribute('data-cert-meta') || btn.getAttribute('data-cert-desc'),
+          badge: btn.getAttribute('data-cert-badge')
+        });
+      });
     });
-    card.addEventListener('mouseleave', () => {
-      card.style.transform = '';
+
+    // Trigger on clicking certificate image container
+    document.querySelectorAll('.cert-img-container').forEach(container => {
+      container.addEventListener('click', () => {
+        openModal({
+          src: container.getAttribute('data-cert-src'),
+          title: container.getAttribute('data-cert-title'),
+          issuer: container.getAttribute('data-cert-issuer'),
+          desc: container.getAttribute('data-cert-meta'),
+          badge: container.getAttribute('data-cert-badge')
+        });
+      });
+
+      // Keyboard accessibility (Enter or Space)
+      container.addEventListener('keydown', (e) => {
+        if (e.key === 'Enter' || e.key === ' ') {
+          e.preventDefault();
+          container.click();
+        }
+      });
     });
-  });
+
+    // Close handlers
+    if (modalClose) {
+      modalClose.addEventListener('click', closeModal);
+    }
+    if (modalBackdrop) {
+      modalBackdrop.addEventListener('click', closeModal);
+    }
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape' && modal.classList.contains('active')) {
+        closeModal();
+      }
+    });
+
+    // Filter Tabs
+    const filterButtons = document.querySelectorAll('.cert-filter-btn');
+    const cards = document.querySelectorAll('.certificate-card');
+
+    filterButtons.forEach(btn => {
+      btn.addEventListener('click', () => {
+        filterButtons.forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+
+        const filter = btn.getAttribute('data-filter');
+
+        cards.forEach(card => {
+          const category = card.getAttribute('data-category');
+          if (filter === 'all' || category === filter) {
+            card.style.display = 'flex';
+          } else {
+            card.style.display = 'none';
+          }
+        });
+      });
+    });
+  }
+
+  initCertificates();
+
 })();

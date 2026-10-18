@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Resume - GANESH.A</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    /* ATS-Friendly Clean Resume CSS */
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: 'Inter', system-ui, -apple-system, sans-serif;
+      color: #1e293b;
+      background: #f8fafc;
+      line-height: 1.5;
+      font-size: 10.5pt;
+      padding: 40px 20px;
+    }
+
+    .resume-wrapper {
+      max-width: 800px;
+      margin: 0 auto;
+      background: #ffffff;
+      padding: 48px 56px;
+      border-radius: 8px;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.06);
+      border: 1px solid #e2e8f0;
+    }
+
+    /* HEADER */
+    .resume-header {
+      text-align: center;
+      border-bottom: 2px solid #0f2537;
+      padding-bottom: 16px;
+      margin-bottom: 20px;
+    }
+
+    .candidate-name {
+      font-size: 24pt;
+      font-weight: 800;
+      color: #0f2537;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      margin-bottom: 6px;
+    }
+
+    .contact-line {
+      font-size: 9.5pt;
+      color: #475569;
+      font-weight: 500;
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 16px;
+    }
+
+    .contact-item a {
+      color: #0284c7;
+      text-decoration: none;
+    }
+    .contact-item a:hover { text-decoration: underline; }
+
+    /* SECTION STYLES */
+    .section {
+      margin-bottom: 18px;
+    }
+
+    .section-title {
+      font-size: 11pt;
+      font-weight: 700;
+      color: #0f2537;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      border-bottom: 1px solid #cbd5e1;
+      padding-bottom: 4px;
+      margin-bottom: 10px;
+    }
+
+    .summary-text {
+      font-size: 10pt;
+      color: #334155;
+      text-align: justify;
+      line-height: 1.55;
+    }
+
+    /* SKILLS GRID */
+    .skills-list {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+
+    .skill-category {
+      font-size: 10pt;
+      color: #334155;
+    }
+    .skill-cat-title {
+      font-weight: 700;
+      color: #0f2537;
+      width: 170px;
+      display: inline-block;
+    }
+
+    /* PROJECTS & EDUCATION */
+    .item-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      margin-bottom: 4px;
+    }
+
+    .item-title {
+      font-size: 10.5pt;
+      font-weight: 700;
+      color: #0f2537;
+    }
+
+    .item-subtitle {
+      font-size: 9.5pt;
+      font-weight: 600;
+      color: #0284c7;
+    }
+
+    .item-date {
+      font-size: 9.5pt;
+      font-weight: 600;
+      color: #64748b;
+    }
+
+    .item-bullets {
+      list-style-type: disc;
+      padding-left: 18px;
+      margin-top: 4px;
+    }
+
+    .item-bullets li {
+      font-size: 9.5pt;
+      color: #334155;
+      margin-bottom: 4px;
+      line-height: 1.5;
+    }
+
+    /* PRINT RULES */
+    @media print {
+      body {
+        background: #ffffff;
+        padding: 0;
+        color: #000000;
+      }
+      .resume-wrapper {
+        box-shadow: none;
+        border: none;
+        padding: 0;
+        max-width: 100%;
+      }
+      .no-print { display: none; }
+      a { color: #000000; text-decoration: none; }
+    }
+
+    /* ACTION BAR */
+    .action-bar {
+      max-width: 800px;
+      margin: 0 auto 20px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .btn-print {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 10px 20px;
+      background: #0284c7;
+      color: #ffffff;
+      border: none;
+      border-radius: 50px;
+      font-size: 0.9rem;
+      font-weight: 600;
+      cursor: pointer;
+      box-shadow: 0 4px 12px rgba(2, 132, 199, 0.3);
+      transition: background 0.2s;
+    }
+    .btn-print:hover { background: #0369a1; }
+    .back-link {
+      font-size: 0.9rem;
+      color: #0284c7;
+      font-weight: 600;
+      text-decoration: none;
+    }
+    .back-link:hover { text-decoration: underline; }
+  </style>
+</head>
+<body>
+
+  <div class="action-bar no-print">
+    <a href="index.html" class="back-link">&larr; Back to Portfolio</a>
+    <button onclick="window.print()" class="btn-print">
+      <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 6 2 18 2 18 9"/><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><rect x="6" y="14" width="12" height="8"/></svg>
+      Print / Save as PDF
+    </button>
+  </div>
+
+  <div class="resume-wrapper">
+    <!-- HEADER -->
+    <header class="resume-header">
+      <h1 class="candidate-name">GANESH.A</h1>
+      <div class="contact-line">
+        <span class="contact-item">Dindigul, Tamil Nadu</span>
+        <span class="contact-item">&bull;</span>
+        <span class="contact-item">+91 9344046491</span>
+        <span class="contact-item">&bull;</span>
+        <span class="contact-item"><a href="mailto:gganesh6099@gmail.com">gganesh6099@gmail.com</a></span>
+        <span class="contact-item">&bull;</span>
+        <span class="contact-item"><a href="https://github.com/gganesh6099-gif" target="_blank">GitHub</a></span>
+        <span class="contact-item">&bull;</span>
+        <span class="contact-item"><a href="https://www.linkedin.com/in/a-ganesh-2b4816409" target="_blank">LinkedIn</a></span>
+      </div>
+    </header>
+
+    <!-- PROFESSIONAL SUMMARY -->
+    <section class="section">
+      <h2 class="section-title">Professional Summary</h2>
+      <p class="summary-text">
+        Motivated B.Sc. Computer Science graduate with a strong foundation in Python, Java, C++, SQL, and web development. Passionate about software engineering, UI/UX design, and algorithmic problem-solving. Demonstrated practical ability through hands-on academic projects creating interactive UI/UX prototypes and software applications. Eager to leverage technical skills in an entry-level software development or web engineering role within a dynamic organization.
+      </p>
+    </section>
+
+    <!-- TECHNICAL SKILLS -->
+    <section class="section">
+      <h2 class="section-title">Technical Skills</h2>
+      <div class="skills-list">
+        <div class="skill-category">
+          <span class="skill-cat-title">Programming Languages:</span> Python, Java, C++
+        </div>
+        <div class="skill-category">
+          <span class="skill-cat-title">Web Technologies:</span> HTML, CSS, JavaScript Basics
+        </div>
+        <div class="skill-category">
+          <span class="skill-cat-title">UI/UX Design:</span> Figma, Wireframing, High-Fidelity Prototyping, Color Theory, Typography, Component-Based Design
+        </div>
+        <div class="skill-category">
+          <span class="skill-cat-title">Core Concepts:</span> Database Management Systems (SQL), Data Structures, Operating Systems, Computer Networks, Software Engineering
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section class="section">
+      <h2 class="section-title">Projects</h2>
+      
+      <div class="project-block">
+        <div class="item-header">
+          <div>
+            <span class="item-title">BookMyShow UI/UX Design</span>
+            <span class="item-subtitle"> &bull; Figma Prototype</span>
+          </div>
+          <span class="item-date">2026</span>
+        </div>
+        <ul class="item-bullets">
+          <li>Designed a modern, user-friendly movie ticket booking application prototype using Figma, adhering to UI/UX design principles, color theory, typography, and component-based design.</li>
+          <li>Created wireframes, high-fidelity UI screens, and interactive user flows for core features including user login, movie browsing, seat selection, booking confirmation, and payment screens.</li>
+          <li>Focused on intuitive navigation, responsive layouts, and visual hierarchy to deliver a seamless user experience.</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- EDUCATION -->
+    <section class="section">
+      <h2 class="section-title">Education</h2>
+      
+      <div class="education-block">
+        <div class="item-header">
+          <div>
+            <span class="item-title">Bachelor of Science in Computer Science (B.Sc. CS)</span>
+            <div class="item-subtitle">GTN Arts College, Dindigul, Tamil Nadu</div>
+          </div>
+          <span class="item-date">2024 &ndash; 2027</span>
+        </div>
+        <ul class="item-bullets">
+          <li><strong>Relevant Coursework:</strong> Programming Languages (Python, Java, C++), Data Structures & Algorithms, Database Management Systems (DBMS), Operating Systems, Computer Networks, Software Development, Web Technologies.</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- LANGUAGES -->
+    <section class="section">
+      <h2 class="section-title">Languages</h2>
+      <div class="skills-list">
+        <div class="skill-category">
+          <span class="skill-cat-title">English:</span> Full Professional Proficiency (Well Known)
+        </div>
+        <div class="skill-category">
+          <span class="skill-cat-title">Tamil:</span> Native / Fluent Proficiency (Well Known)
+        </div>
+      </div>
+    </section>
+
+  </div>
+
+</body>
+</html>
