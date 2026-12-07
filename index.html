@@ -8,11 +8,147 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link
-    href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Inter:wght@300;400;500;600;700;800&family=Noto+Sans+Tamil:wght@600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap"
+    href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Inter:wght@300;400;500;600;700;800;900&family=Noto+Sans+Tamil:wght@600;700;800&family=Plus+Jakarta+Sans:wght@600;700;800&family=Space+Grotesk:wght@500;600;700;800&display=swap"
     rel="stylesheet"
   />
+  <script>
+    (function () {
+      var sectionHashes = ['#about', '#education', '#skills', '#resume', '#certificates', '#projects', '#contact', '#hero'];
+      if (sectionHashes.indexOf(window.location.hash) !== -1) {
+        document.documentElement.classList.add('intro-skip');
+      }
+    })();
+  </script>
 </head>
-<body>
+<body class="intro-active">
+
+  <!-- =============================================================
+       MINIMAL WHITE & BLUE FLASH SCREEN INTRO (~3.7s)
+       ============================================================= -->
+  <aside id="introFlash" class="intro-flash" role="dialog" aria-modal="true" aria-label="Ganesh Portfolio Introduction">
+    <!-- Subtle Sky-Blue Radial Ambient Backdrop -->
+    <div class="intro-bg" aria-hidden="true"></div>
+
+    <!-- Top-Right Flowing Blue Abstract Lines -->
+    <div class="intro-wave intro-wave-tr" aria-hidden="true">
+      <svg class="intro-wave-svg" viewBox="0 0 500 500" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <defs>
+          <linearGradient id="introWaveGradTR" x1="120" y1="0" x2="500" y2="420" gradientUnits="userSpaceOnUse">
+            <stop offset="0%" stop-color="#034ea2"/>
+            <stop offset="50%" stop-color="#0284c7"/>
+            <stop offset="100%" stop-color="#2563eb"/>
+          </linearGradient>
+        </defs>
+        <path class="intro-wave-line" style="--i:0; --len:1040; opacity:0.96" stroke="url(#introWaveGradTR)" stroke-width="4.4" stroke-linecap="round" d="M 120.0 -45.0 C 115.8 -25.8, 81.7 35.0, 95.0 70.0 C 108.3 105.0, 196.7 130.8, 200.0 165.0 C 203.3 199.2, 117.5 231.7, 115.0 275.0 C 112.5 318.3, 135.0 395.8, 185.0 425.0 C 235.0 454.2, 353.3 471.7, 415.0 450.0 C 476.7 428.3, 531.7 320.8, 555.0 295.0"/>
+        <path class="intro-wave-line" style="--i:1; --len:1018; opacity:0.94" stroke="url(#introWaveGradTR)" stroke-width="4.26" stroke-linecap="round" d="M 135.8 -45.0 C 131.5 -26.0, 97.5 34.0, 110.0 68.8 C 122.5 103.5, 208.3 129.5, 210.8 163.3 C 213.4 197.2, 128.2 229.6, 125.4 271.7 C 122.6 313.8, 145.9 388.1, 194.2 415.8 C 242.4 443.5, 354.9 459.9, 415.0 437.9 C 475.1 415.9, 531.7 309.4, 555.0 283.8"/>
+        <path class="intro-wave-line" style="--i:2; --len:996; opacity:0.91" stroke="url(#introWaveGradTR)" stroke-width="4.12" stroke-linecap="round" d="M 151.7 -45.0 C 147.2 -26.3, 113.3 33.1, 125.0 67.5 C 136.7 101.9, 219.9 128.2, 221.7 161.7 C 223.5 195.1, 138.9 227.5, 135.8 268.3 C 132.8 309.2, 156.8 380.4, 203.3 406.7 C 249.9 432.9, 356.4 448.2, 415.0 425.8 C 473.6 403.5, 531.7 298.1, 555.0 272.5"/>
+        <path class="intro-wave-line" style="--i:3; --len:975; opacity:0.88" stroke="url(#introWaveGradTR)" stroke-width="3.98" stroke-linecap="round" d="M 167.5 -45.0 C 162.9 -26.5, 129.2 32.1, 140.0 66.3 C 150.8 100.4, 231.5 126.9, 232.5 160.0 C 233.5 193.1, 149.6 225.4, 146.3 265.0 C 142.9 304.6, 167.7 372.7, 212.5 397.5 C 257.3 422.3, 357.9 436.5, 415.0 413.8 C 472.1 391.0, 531.7 286.7, 555.0 261.3"/>
+        <path class="intro-wave-line" style="--i:4; --len:953; opacity:0.86" stroke="url(#introWaveGradTR)" stroke-width="3.84" stroke-linecap="round" d="M 183.3 -45.0 C 178.6 -26.7, 145.0 31.1, 155.0 65.0 C 165.0 98.9, 243.1 125.6, 243.3 158.3 C 243.6 191.1, 160.3 223.3, 156.7 261.7 C 153.1 300.0, 178.6 365.0, 221.7 388.3 C 264.7 411.7, 359.4 424.7, 415.0 401.7 C 470.6 378.6, 531.7 275.3, 555.0 250.0"/>
+        <path class="intro-wave-line" style="--i:5; --len:932; opacity:0.84" stroke="url(#introWaveGradTR)" stroke-width="3.7" stroke-linecap="round" d="M 199.2 -45.0 C 194.3 -26.9, 160.8 30.1, 170.0 63.8 C 179.2 97.4, 254.7 124.2, 254.2 156.7 C 253.7 189.1, 171.0 221.3, 167.1 258.3 C 163.2 295.4, 189.5 357.3, 230.8 379.2 C 272.2 401.0, 361.0 413.0, 415.0 389.6 C 469.0 366.2, 531.7 263.9, 555.0 238.8"/>
+        <path class="intro-wave-line" style="--i:6; --len:910; opacity:0.81" stroke="url(#introWaveGradTR)" stroke-width="3.56" stroke-linecap="round" d="M 215.0 -45.0 C 210.0 -27.1, 176.7 29.2, 185.0 62.5 C 193.3 95.8, 266.3 122.9, 265.0 155.0 C 263.8 187.1, 181.7 219.2, 177.5 255.0 C 173.3 290.8, 200.4 349.6, 240.0 370.0 C 279.6 390.4, 362.5 401.3, 415.0 377.5 C 467.5 353.8, 531.7 252.5, 555.0 227.5"/>
+        <path class="intro-wave-line" style="--i:7; --len:889; opacity:0.78" stroke="url(#introWaveGradTR)" stroke-width="3.42" stroke-linecap="round" d="M 230.8 -45.0 C 225.7 -27.3, 192.5 28.2, 200.0 61.3 C 207.5 94.3, 277.8 121.6, 275.8 153.3 C 273.8 185.1, 192.4 217.1, 187.9 251.7 C 183.5 286.3, 211.3 341.9, 249.2 360.8 C 287.0 379.8, 364.0 389.5, 415.0 365.4 C 466.0 341.3, 531.7 241.1, 555.0 216.3"/>
+        <path class="intro-wave-line" style="--i:8; --len:868; opacity:0.76" stroke="url(#introWaveGradTR)" stroke-width="3.28" stroke-linecap="round" d="M 246.7 -45.0 C 241.4 -27.5, 208.3 27.2, 215.0 60.0 C 221.7 92.8, 289.4 120.3, 286.7 151.7 C 283.9 183.1, 203.1 215.0, 198.3 248.3 C 193.6 281.7, 222.2 334.2, 258.3 351.7 C 294.4 369.2, 365.6 377.8, 415.0 353.3 C 464.4 328.9, 531.7 229.7, 555.0 205.0"/>
+        <path class="intro-wave-line" style="--i:9; --len:848; opacity:0.74" stroke="url(#introWaveGradTR)" stroke-width="3.14" stroke-linecap="round" d="M 262.5 -45.0 C 257.1 -27.7, 224.2 26.3, 230.0 58.8 C 235.8 91.3, 301.0 119.0, 297.5 150.0 C 294.0 181.0, 213.8 212.9, 208.8 245.0 C 203.8 277.1, 233.1 326.5, 267.5 342.5 C 301.9 358.5, 367.1 366.0, 415.0 341.3 C 462.9 316.5, 531.7 218.3, 555.0 193.8"/>
+        <path class="intro-wave-line" style="--i:10; --len:827; opacity:0.71" stroke="url(#introWaveGradTR)" stroke-width="3" stroke-linecap="round" d="M 278.3 -45.0 C 272.8 -27.9, 240.0 25.3, 245.0 57.5 C 250.0 89.7, 312.6 117.6, 308.3 148.3 C 304.0 179.0, 224.4 210.8, 219.2 241.7 C 213.9 272.5, 244.0 318.8, 276.7 333.3 C 309.3 347.9, 368.6 354.3, 415.0 329.2 C 461.4 304.0, 531.7 206.9, 555.0 182.5"/>
+        <path class="intro-wave-line" style="--i:11; --len:807; opacity:0.68" stroke="url(#introWaveGradTR)" stroke-width="2.86" stroke-linecap="round" d="M 294.2 -45.0 C 288.5 -28.1, 255.8 24.3, 260.0 56.3 C 264.2 88.2, 324.2 116.3, 319.2 146.7 C 314.1 177.0, 235.1 208.8, 229.6 238.3 C 224.0 267.9, 254.9 311.0, 285.8 324.2 C 316.7 337.3, 370.1 342.6, 415.0 317.1 C 459.9 291.6, 531.7 195.6, 555.0 171.3"/>
+        <path class="intro-wave-line" style="--i:12; --len:787; opacity:0.66" stroke="url(#introWaveGradTR)" stroke-width="2.72" stroke-linecap="round" d="M 310.0 -45.0 C 304.2 -28.3, 271.7 23.3, 275.0 55.0 C 278.3 86.7, 335.8 115.0, 330.0 145.0 C 324.2 175.0, 245.8 206.7, 240.0 235.0 C 234.2 263.3, 265.8 303.3, 295.0 315.0 C 324.2 326.7, 371.7 330.8, 415.0 305.0 C 458.3 279.2, 531.7 184.2, 555.0 160.0"/>
+      </svg>
+    </div>
+
+    <!-- Bottom-Left Flowing Blue Abstract Lines -->
+    <div class="intro-wave intro-wave-bl" aria-hidden="true">
+      <svg class="intro-wave-svg" viewBox="0 0 500 500" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <defs>
+          <linearGradient id="introWaveGradBL" x1="0" y1="120" x2="380" y2="500" gradientUnits="userSpaceOnUse">
+            <stop offset="0%" stop-color="#2563eb"/>
+            <stop offset="50%" stop-color="#0284c7"/>
+            <stop offset="100%" stop-color="#034ea2"/>
+          </linearGradient>
+        </defs>
+        <path class="intro-wave-line" style="--i:0; --len:975; opacity:0.96" stroke="url(#introWaveGradBL)" stroke-width="4.4" stroke-linecap="round" d="M -55.0 195.0 C -35.0 173.3, 10.8 85.0, 65.0 65.0 C 119.2 45.0, 223.3 50.0, 270.0 75.0 C 316.7 100.0, 345.8 170.0, 345.0 215.0 C 344.2 260.0, 269.2 303.3, 265.0 345.0 C 260.8 386.7, 300.0 428.3, 320.0 465.0 C 340.0 501.7, 374.2 548.3, 385.0 565.0"/>
+        <path class="intro-wave-line" style="--i:1; --len:957; opacity:0.94" stroke="url(#introWaveGradBL)" stroke-width="4.26" stroke-linecap="round" d="M -55.0 205.4 C -35.0 183.8, 12.0 96.0, 65.0 75.8 C 118.0 55.7, 218.1 60.4, 262.9 84.6 C 307.8 108.8, 335.8 176.8, 334.2 220.8 C 332.6 264.9, 257.8 307.8, 253.3 348.8 C 248.8 389.7, 287.5 430.6, 307.1 466.7 C 326.7 502.7, 360.2 548.6, 370.8 565.0"/>
+        <path class="intro-wave-line" style="--i:2; --len:938; opacity:0.91" stroke="url(#introWaveGradBL)" stroke-width="4.12" stroke-linecap="round" d="M -55.0 215.8 C -35.0 194.3, 13.2 106.9, 65.0 86.7 C 116.8 66.4, 212.8 70.8, 255.8 94.2 C 298.9 117.5, 325.7 183.6, 323.3 226.7 C 321.0 269.7, 246.5 312.2, 241.7 352.5 C 236.8 392.8, 275.0 432.9, 294.2 468.3 C 313.3 503.8, 346.3 548.9, 356.7 565.0"/>
+        <path class="intro-wave-line" style="--i:3; --len:920; opacity:0.88" stroke="url(#introWaveGradBL)" stroke-width="3.98" stroke-linecap="round" d="M -55.0 226.3 C -35.0 204.8, 14.4 117.9, 65.0 97.5 C 115.6 77.1, 207.5 81.3, 248.8 103.8 C 290.0 126.3, 315.6 190.4, 312.5 232.5 C 309.4 274.6, 235.2 316.7, 230.0 356.3 C 224.8 395.8, 262.5 435.2, 281.3 470.0 C 300.0 504.8, 332.3 549.2, 342.5 565.0"/>
+        <path class="intro-wave-line" style="--i:4; --len:901; opacity:0.86" stroke="url(#introWaveGradBL)" stroke-width="3.84" stroke-linecap="round" d="M -55.0 236.7 C -35.0 215.3, 15.6 128.9, 65.0 108.3 C 114.4 87.8, 202.2 91.7, 241.7 113.3 C 281.1 135.0, 305.6 197.2, 301.7 238.3 C 297.8 279.4, 223.9 321.1, 218.3 360.0 C 212.8 398.9, 250.0 437.5, 268.3 471.7 C 286.7 505.8, 318.3 549.4, 328.3 565.0"/>
+        <path class="intro-wave-line" style="--i:5; --len:883; opacity:0.84" stroke="url(#introWaveGradBL)" stroke-width="3.7" stroke-linecap="round" d="M -55.0 247.1 C -35.0 225.8, 16.7 139.9, 65.0 119.2 C 113.3 98.5, 196.9 102.1, 234.6 122.9 C 272.2 143.8, 295.5 204.0, 290.8 244.2 C 286.2 284.3, 212.6 325.6, 206.7 363.8 C 200.8 401.9, 237.5 439.8, 255.4 473.3 C 273.3 506.9, 304.4 549.7, 314.2 565.0"/>
+        <path class="intro-wave-line" style="--i:6; --len:865; opacity:0.81" stroke="url(#introWaveGradBL)" stroke-width="3.56" stroke-linecap="round" d="M -55.0 257.5 C -35.0 236.3, 17.9 150.8, 65.0 130.0 C 112.1 109.2, 191.7 112.5, 227.5 132.5 C 263.3 152.5, 285.4 210.8, 280.0 250.0 C 274.6 289.2, 201.3 330.0, 195.0 367.5 C 188.8 405.0, 225.0 442.1, 242.5 475.0 C 260.0 507.9, 290.4 550.0, 300.0 565.0"/>
+        <path class="intro-wave-line" style="--i:7; --len:846; opacity:0.78" stroke="url(#introWaveGradBL)" stroke-width="3.42" stroke-linecap="round" d="M -55.0 267.9 C -35.0 246.7, 19.1 161.8, 65.0 140.8 C 110.9 119.9, 186.4 122.9, 220.4 142.1 C 254.4 161.3, 275.3 217.6, 269.2 255.8 C 263.0 294.0, 189.9 334.4, 183.3 371.3 C 176.7 408.1, 212.5 444.4, 229.6 476.7 C 246.7 509.0, 276.5 550.3, 285.8 565.0"/>
+        <path class="intro-wave-line" style="--i:8; --len:828; opacity:0.76" stroke="url(#introWaveGradBL)" stroke-width="3.28" stroke-linecap="round" d="M -55.0 278.3 C -35.0 257.2, 20.3 172.8, 65.0 151.7 C 109.7 130.6, 181.1 133.3, 213.3 151.7 C 245.6 170.0, 265.3 224.4, 258.3 261.7 C 251.4 298.9, 178.6 338.9, 171.7 375.0 C 164.7 411.1, 200.0 446.7, 216.7 478.3 C 233.3 510.0, 262.5 550.6, 271.7 565.0"/>
+        <path class="intro-wave-line" style="--i:9; --len:810; opacity:0.74" stroke="url(#introWaveGradBL)" stroke-width="3.14" stroke-linecap="round" d="M -55.0 288.8 C -35.0 267.7, 21.5 183.8, 65.0 162.5 C 108.5 141.3, 175.8 143.8, 206.3 161.3 C 236.7 178.8, 255.2 231.3, 247.5 267.5 C 239.8 303.8, 167.3 343.3, 160.0 378.8 C 152.7 414.2, 187.5 449.0, 203.8 480.0 C 220.0 511.0, 248.5 550.8, 257.5 565.0"/>
+        <path class="intro-wave-line" style="--i:10; --len:792; opacity:0.71" stroke="url(#introWaveGradBL)" stroke-width="3" stroke-linecap="round" d="M -55.0 299.2 C -35.0 278.2, 22.6 194.7, 65.0 173.3 C 107.4 151.9, 170.6 154.2, 199.2 170.8 C 227.8 187.5, 245.1 238.1, 236.7 273.3 C 228.2 308.6, 156.0 347.8, 148.3 382.5 C 140.7 417.2, 175.0 451.3, 190.8 481.7 C 206.7 512.1, 234.6 551.1, 243.3 565.0"/>
+        <path class="intro-wave-line" style="--i:11; --len:774; opacity:0.68" stroke="url(#introWaveGradBL)" stroke-width="2.86" stroke-linecap="round" d="M -55.0 309.6 C -35.0 288.7, 23.8 205.7, 65.0 184.2 C 106.2 162.6, 165.3 164.6, 192.1 180.4 C 218.9 196.3, 235.1 244.9, 225.8 279.2 C 216.6 313.5, 144.7 352.2, 136.7 386.3 C 128.7 420.3, 162.5 453.5, 177.9 483.3 C 193.3 513.1, 220.6 551.4, 229.2 565.0"/>
+        <path class="intro-wave-line" style="--i:12; --len:756; opacity:0.66" stroke="url(#introWaveGradBL)" stroke-width="2.72" stroke-linecap="round" d="M -55.0 320.0 C -35.0 299.2, 25.0 216.7, 65.0 195.0 C 105.0 173.3, 160.0 175.0, 185.0 190.0 C 210.0 205.0, 225.0 251.7, 215.0 285.0 C 205.0 318.3, 133.3 356.7, 125.0 390.0 C 116.7 423.3, 150.0 455.8, 165.0 485.0 C 180.0 514.2, 206.7 551.7, 215.0 565.0"/>
+      </svg>
+    </div>
+
+    <!-- Center Typography Stage -->
+    <div class="intro-center">
+      <div class="intro-name">Ganesh</div>
+      <div class="intro-subtitle-wrap">
+        <span class="intro-rule" aria-hidden="true"></span>
+        <span class="intro-subtitle">PORTFOLIO</span>
+        <span class="intro-rule" aria-hidden="true"></span>
+      </div>
+    </div>
+
+    <!-- Minimal Non-Intrusive Skip Button -->
+    <button type="button" class="intro-skip-btn" id="introSkipBtn" aria-label="Skip intro">
+      <span>Skip</span>
+      <svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M5 12h14M13 5l7 7-7 7"/>
+      </svg>
+    </button>
+  </aside>
+
+  <!-- MINIMAL BLUE & WHITE ANIMATED BACKGROUND LAYER -->
+  <div id="ambientBg" class="ambient-bg" aria-hidden="true">
+    <!-- Floating Soft Blurred Gradient Shapes -->
+    <div class="ambient-parallax" id="ambientParallax">
+      <div class="ambient-blob ambient-blob-1"></div>
+      <div class="ambient-blob ambient-blob-2"></div>
+      <div class="ambient-blob ambient-blob-3"></div>
+    </div>
+
+    <!-- Soft Continuous Flowing Blue & White Waves -->
+    <div class="ambient-wave-band ambient-wave-top">
+      <div class="ambient-wave-track ambient-wave-track-slow">
+        <svg class="ambient-wave-tile" viewBox="0 0 1440 220" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+          <defs>
+            <linearGradient id="ambientWaveGrad1" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0%" stop-color="#bae6fd" stop-opacity="0.28"/>
+              <stop offset="65%" stop-color="#e0f2fe" stop-opacity="0.16"/>
+              <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+            </linearGradient>
+          </defs>
+          <path d="M0,96 C240,156 480,36 720,96 C960,156 1200,36 1440,96 L1440,0 L0,0 Z" fill="url(#ambientWaveGrad1)"/>
+        </svg>
+        <svg class="ambient-wave-tile" viewBox="0 0 1440 220" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M0,96 C240,156 480,36 720,96 C960,156 1200,36 1440,96 L1440,0 L0,0 Z" fill="url(#ambientWaveGrad1)"/>
+        </svg>
+      </div>
+    </div>
+
+    <div class="ambient-wave-band ambient-wave-bottom">
+      <div class="ambient-wave-track ambient-wave-track-fast">
+        <svg class="ambient-wave-tile" viewBox="0 0 1440 260" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+          <defs>
+            <linearGradient id="ambientWaveGrad2" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0%" stop-color="#ffffff" stop-opacity="0"/>
+              <stop offset="45%" stop-color="#e0f2fe" stop-opacity="0.26"/>
+              <stop offset="100%" stop-color="#7dd3fc" stop-opacity="0.22"/>
+            </linearGradient>
+          </defs>
+          <path d="M0,130 C360,50 360,210 720,130 C1080,50 1080,210 1440,130 L1440,260 L0,260 Z" fill="url(#ambientWaveGrad2)"/>
+        </svg>
+        <svg class="ambient-wave-tile" viewBox="0 0 1440 260" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M0,130 C360,50 360,210 720,130 C1080,50 1080,210 1440,130 L1440,260 L0,260 Z" fill="url(#ambientWaveGrad2)"/>
+        </svg>
+      </div>
+    </div>
+
+    <!-- Floating Light-Blue Particles Canvas -->
+    <canvas id="ambientParticlesCanvas" class="ambient-particles-canvas"></canvas>
+  </div>
 
   <!-- TOP NAVIGATION BAR -->
   <nav class="navbar" id="navbar">
@@ -396,243 +532,280 @@
     </div>
   </section>
 
-  <!-- CERTIFICATES & ACHIEVEMENTS SECTION -->
+  <!-- CERTIFICATES & ACHIEVEMENTS SECTION (EXPANDABLE ACCORDION) -->
   <section class="section certificates-section" id="certificates">
     <div class="container">
       <div class="section-title-wrap">
-        <h2 class="section-title">Certifications &amp; Achievements</h2>
+        <h2 class="section-title">Certifications</h2>
         <div class="section-underline"></div>
-        <p class="section-subtitle-text">Official government certifications, skill development programs, and technical achievements.</p>
+        <p class="section-subtitle-text">Select a category below to explore and view my verified credentials.</p>
       </div>
 
-      <!-- Category Filter Tabs -->
-      <div class="cert-filter-wrap">
-        <button type="button" class="cert-filter-btn active" data-filter="featured">
-          Featured Certifications (3)
-        </button>
-        <button type="button" class="cert-filter-btn" data-filter="all">
-          All Credentials (7)
-        </button>
-        <button type="button" class="cert-filter-btn" data-filter="courses">
-          Course Certificates (4)
-        </button>
-      </div>
+      <div class="cert-accordion" id="certAccordion">
 
-      <div class="certificates-grid" id="certificatesGrid">
-
-        <!-- ================= NEW CERTIFICATE 1: Government Technical Examination ================= -->
-        <div class="certificate-card card-style cert-card-featured" data-category="featured">
-          <div class="cert-img-container" data-cert-src="certificates/cert-typewriting-english.jpg" data-cert-title="Junior Grade Typewriting English" data-cert-issuer="Government of Tamil Nadu, Department of Technical Education" data-cert-meta="First Class (30 WPM) • February 2022 • Reg: 222303466" data-cert-badge="Government Certified • First Class" role="button" tabindex="0" title="Click to view full certificate">
-            <img src="certificates/cert-typewriting-english.jpg" alt="Junior Grade Typewriting English Certificate" class="cert-img" loading="lazy" />
-            <span class="cert-score-badge badge-first-class">First Class • 30 WPM</span>
-            <div class="cert-hover-hint">
-              <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg>
-              <span>View Fullscreen</span>
-            </div>
-          </div>
-          <div class="cert-body">
-            <span class="cert-org-tag">Govt. of Tamil Nadu • DOTE</span>
-            <h3 class="cert-card-title">Junior Grade Typewriting English</h3>
-            <p class="cert-course-name">Government Technical Examination in Commerce Subjects</p>
-            <p class="cert-desc-text">Awarded First Class in Junior Grade English Typewriting with a verified speed of 30 Words Per Minute by the Directorate of Technical Education, Chennai.</p>
-            <div class="cert-meta-info">
-              <span class="cert-meta-item">
-                <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
-                February 2022
+        <!-- 1. Course Certifications -->
+        <div class="cert-accordion-item">
+          <button type="button" class="cert-accordion-trigger" aria-expanded="false" aria-controls="cert-panel-courses" id="cert-heading-courses">
+            <span class="cert-accordion-left">
+              <span class="cert-cat-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>
               </span>
-              <span class="cert-meta-item cert-id-text">Reg: 222303466</span>
-            </div>
-            <div class="cert-actions">
-              <button type="button" class="btn-view-cert" data-cert-src="certificates/cert-typewriting-english.jpg" data-cert-title="Junior Grade Typewriting English" data-cert-issuer="Government of Tamil Nadu, Department of Technical Education" data-cert-meta="First Class (30 WPM) • February 2022 • Reg: 222303466" data-cert-badge="Government Certified • First Class">
-                <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
-                View Certificate
-              </button>
+              <span class="cert-cat-text-wrap">
+                <span class="cert-cat-title">Course Certifications</span>
+                <span class="cert-cat-count">4 Certificates</span>
+              </span>
+            </span>
+            <span class="cert-toggle-icon" aria-hidden="true">
+              <span class="toggle-bar toggle-bar-h"></span>
+              <span class="toggle-bar toggle-bar-v"></span>
+            </span>
+          </button>
+          <div class="cert-accordion-panel" id="cert-panel-courses" role="region" aria-labelledby="cert-heading-courses" aria-hidden="true">
+            <div class="cert-accordion-inner">
+              <ul class="cert-list">
+                <li>
+                  <button type="button" class="cert-list-row"
+                    data-cert-src="certificates/2 certificate.png"
+                    data-cert-download="certificates/2 certificate.pdf"
+                    data-cert-download-name="Python_Programming_Cybernaut.pdf"
+                    data-cert-title="Python Programming"
+                    data-cert-issuer="Cybernaut • Cybernaut's Tech Trio Course on Python"
+                    data-cert-meta="Score: 80% • 30/04/2026 • ID: CNTTPY02600021"
+                    data-cert-badge="Course Certification • 80%">
+                    <span class="cert-row-left">
+                      <span class="cert-row-dot" aria-hidden="true">
+                        <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg>
+                      </span>
+                      <span class="cert-row-info">
+                        <span class="cert-row-name">Python Programming</span>
+                        <span class="cert-row-meta">Cybernaut &bull; Score: 80% &bull; 30/04/2026</span>
+                      </span>
+                    </span>
+                    <span class="cert-row-action">
+                      <span>View</span>
+                      <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+                    </span>
+                  </button>
+                </li>
+                <li>
+                  <button type="button" class="cert-list-row"
+                    data-cert-src="certificates/Ganesh A_Certificate.png"
+                    data-cert-download="certificates/Ganesh A_Certificate.pdf"
+                    data-cert-download-name="Cpp_Programming_Cybernaut.pdf"
+                    data-cert-title="C++ Programming"
+                    data-cert-issuer="Cybernaut • Cybernaut's Tech Trio Course on C++"
+                    data-cert-meta="Score: 75% • 14/02/2026 • ID: CNTTCPP02600021"
+                    data-cert-badge="Course Certification • 75%">
+                    <span class="cert-row-left">
+                      <span class="cert-row-dot" aria-hidden="true">
+                        <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg>
+                      </span>
+                      <span class="cert-row-info">
+                        <span class="cert-row-name">C++ Programming</span>
+                        <span class="cert-row-meta">Cybernaut &bull; Score: 75% &bull; 14/02/2026</span>
+                      </span>
+                    </span>
+                    <span class="cert-row-action">
+                      <span>View</span>
+                      <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+                    </span>
+                  </button>
+                </li>
+                <li>
+                  <button type="button" class="cert-list-row"
+                    data-cert-src="certificates/3 certificate.png"
+                    data-cert-download="certificates/3 certificate.pdf"
+                    data-cert-download-name="Java_Programming_Cybernaut.pdf"
+                    data-cert-title="Java Programming"
+                    data-cert-issuer="Cybernaut • Cybernaut's Tech Trio Course on Java"
+                    data-cert-meta="Score: 67% • 24/03/2026 • ID: CNTTJV02600021"
+                    data-cert-badge="Course Certification • 67%">
+                    <span class="cert-row-left">
+                      <span class="cert-row-dot" aria-hidden="true">
+                        <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg>
+                      </span>
+                      <span class="cert-row-info">
+                        <span class="cert-row-name">Java Programming</span>
+                        <span class="cert-row-meta">Cybernaut &bull; Score: 67% &bull; 24/03/2026</span>
+                      </span>
+                    </span>
+                    <span class="cert-row-action">
+                      <span>View</span>
+                      <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+                    </span>
+                  </button>
+                </li>
+                <li>
+                  <button type="button" class="cert-list-row"
+                    data-cert-src="certificates/GANESH_UIUX.png"
+                    data-cert-download="certificates/GANESH_UIUX.pdf"
+                    data-cert-download-name="UI_UX_Design_GTN_Arts.pdf"
+                    data-cert-title="UI / UX Design Certificate Course"
+                    data-cert-issuer="GTN Arts College"
+                    data-cert-meta="04/05/2026 – 14/05/2026 • Reg: 24UCSC014"
+                    data-cert-badge="Course Certification • Verified">
+                    <span class="cert-row-left">
+                      <span class="cert-row-dot" aria-hidden="true">
+                        <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg>
+                      </span>
+                      <span class="cert-row-info">
+                        <span class="cert-row-name">UI / UX Design</span>
+                        <span class="cert-row-meta">GTN Arts College &bull; 04/05/2026 – 14/05/2026</span>
+                      </span>
+                    </span>
+                    <span class="cert-row-action">
+                      <span>View</span>
+                      <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+                    </span>
+                  </button>
+                </li>
+              </ul>
             </div>
           </div>
         </div>
 
-        <!-- ================= NEW CERTIFICATE 2: Idea to MVP ================= -->
-        <div class="certificate-card card-style cert-card-featured" data-category="featured">
-          <div class="cert-img-container" data-cert-src="certificates/cert-idea-to-mvp.jpg" data-cert-title="Idea to MVP" data-cert-issuer="G.T.N. Arts College (Autonomous), Dindigul" data-cert-meta="Certificate of Participation • 02 to 10 September 2026" data-cert-badge="Skill Development • SDTP-26" role="button" tabindex="0" title="Click to view full certificate">
-            <img src="certificates/cert-idea-to-mvp.jpg" alt="Idea to MVP Certificate - G.T.N. Arts College" class="cert-img" loading="lazy" />
-            <span class="cert-score-badge badge-sdtp">Participation • SDTP-26</span>
-            <div class="cert-hover-hint">
-              <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg>
-              <span>View Fullscreen</span>
-            </div>
-          </div>
-          <div class="cert-body">
-            <span class="cert-org-tag">G.T.N. Arts College (Autonomous)</span>
-            <h3 class="cert-card-title">Idea to MVP</h3>
-            <p class="cert-course-name">One Week Skill Development Training Program (SDTP-26)</p>
-            <p class="cert-desc-text">Participated in an intensive one-week hands-on training program organized by the Skill Development Cell on rapid product ideation, validation, and building MVPs.</p>
-            <div class="cert-meta-info">
-              <span class="cert-meta-item">
-                <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
-                02 Sep 2026 – 10 Sep 2026
+        <!-- 2. Technical Certifications -->
+        <div class="cert-accordion-item">
+          <button type="button" class="cert-accordion-trigger" aria-expanded="false" aria-controls="cert-panel-technical" id="cert-heading-technical">
+            <span class="cert-accordion-left">
+              <span class="cert-cat-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="6"/><path d="M15.477 12.89L17 22l-5-3-5 3 1.523-9.11"/></svg>
               </span>
-              <span class="cert-meta-item cert-id-text">Department: CS</span>
-            </div>
-            <div class="cert-actions">
-              <button type="button" class="btn-view-cert" data-cert-src="certificates/cert-idea-to-mvp.jpg" data-cert-title="Idea to MVP" data-cert-issuer="G.T.N. Arts College (Autonomous), Dindigul" data-cert-meta="Certificate of Participation • 02 to 10 September 2026" data-cert-badge="Skill Development • SDTP-26">
-                <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
-                View Certificate
-              </button>
+              <span class="cert-cat-text-wrap">
+                <span class="cert-cat-title">Technical Certifications</span>
+                <span class="cert-cat-count">1 Certificate</span>
+              </span>
+            </span>
+            <span class="cert-toggle-icon" aria-hidden="true">
+              <span class="toggle-bar toggle-bar-h"></span>
+              <span class="toggle-bar toggle-bar-v"></span>
+            </span>
+          </button>
+          <div class="cert-accordion-panel" id="cert-panel-technical" role="region" aria-labelledby="cert-heading-technical" aria-hidden="true">
+            <div class="cert-accordion-inner">
+              <ul class="cert-list">
+                <li>
+                  <button type="button" class="cert-list-row"
+                    data-cert-src="certificates/cert-typewriting-english.jpg"
+                    data-cert-download="certificates/cert-typewriting-english.jpg"
+                    data-cert-download-name="Junior_Grade_Typewriting_English_DOTE.jpg"
+                    data-cert-title="Junior Grade Typewriting English"
+                    data-cert-issuer="Government of Tamil Nadu, Department of Technical Education"
+                    data-cert-meta="Government Technical Examination • First Class (30 WPM) • February 2022 • Reg: 222303466"
+                    data-cert-badge="Government Technical Exam • First Class">
+                    <span class="cert-row-left">
+                      <span class="cert-row-dot" aria-hidden="true">
+                        <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg>
+                      </span>
+                      <span class="cert-row-info">
+                        <span class="cert-row-name">Junior Grade Typewriting English</span>
+                        <span class="cert-row-meta">Govt. of Tamil Nadu (DOTE) &bull; First Class (30 WPM) &bull; Feb 2022</span>
+                      </span>
+                    </span>
+                    <span class="cert-row-action">
+                      <span>View</span>
+                      <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+                    </span>
+                  </button>
+                </li>
+              </ul>
             </div>
           </div>
         </div>
 
-        <!-- ================= NEW CERTIFICATE 3: AI for Everyone ================= -->
-        <div class="certificate-card card-style cert-card-featured" data-category="featured">
-          <div class="cert-img-container" data-cert-src="certificates/cert-ai-for-everyone.jpg" data-cert-title="AI for Everyone" data-cert-issuer="G.T.N. Arts College (Autonomous), Dindigul" data-cert-meta="Certificate of Participation • 02 to 10 September 2026" data-cert-badge="Skill Development • SDTP-26" role="button" tabindex="0" title="Click to view full certificate">
-            <img src="certificates/cert-ai-for-everyone.jpg" alt="AI for Everyone Certificate - G.T.N. Arts College" class="cert-img" loading="lazy" />
-            <span class="cert-score-badge badge-sdtp">Participation • SDTP-26</span>
-            <div class="cert-hover-hint">
-              <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg>
-              <span>View Fullscreen</span>
-            </div>
-          </div>
-          <div class="cert-body">
-            <span class="cert-org-tag">G.T.N. Arts College (Autonomous)</span>
-            <h3 class="cert-card-title">AI for Everyone</h3>
-            <p class="cert-course-name">One Week Skill Development Training Program (SDTP-26)</p>
-            <p class="cert-desc-text">Completed a one-week specialized skill development program covering foundational concepts of Artificial Intelligence, real-world workflows, and modern AI tools.</p>
-            <div class="cert-meta-info">
-              <span class="cert-meta-item">
-                <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
-                02 Sep 2026 – 10 Sep 2026
+        <!-- 3. Hackathon Certificates -->
+        <div class="cert-accordion-item">
+          <button type="button" class="cert-accordion-trigger" aria-expanded="false" aria-controls="cert-panel-hackathon" id="cert-heading-hackathon">
+            <span class="cert-accordion-left">
+              <span class="cert-cat-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
               </span>
-              <span class="cert-meta-item cert-id-text">Department: B.Sc (CS)</span>
-            </div>
-            <div class="cert-actions">
-              <button type="button" class="btn-view-cert" data-cert-src="certificates/cert-ai-for-everyone.jpg" data-cert-title="AI for Everyone" data-cert-issuer="G.T.N. Arts College (Autonomous), Dindigul" data-cert-meta="Certificate of Participation • 02 to 10 September 2026" data-cert-badge="Skill Development • SDTP-26">
-                <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
-                View Certificate
-              </button>
+              <span class="cert-cat-text-wrap">
+                <span class="cert-cat-title">Hackathon Certificates</span>
+                <span class="cert-cat-count">0 Certificates</span>
+              </span>
+            </span>
+            <span class="cert-toggle-icon" aria-hidden="true">
+              <span class="toggle-bar toggle-bar-h"></span>
+              <span class="toggle-bar toggle-bar-v"></span>
+            </span>
+          </button>
+          <div class="cert-accordion-panel" id="cert-panel-hackathon" role="region" aria-labelledby="cert-heading-hackathon" aria-hidden="true">
+            <div class="cert-accordion-inner">
+              <p class="cert-empty-note">No hackathon certificates have been added to this category yet.</p>
             </div>
           </div>
         </div>
 
-        <!-- ================= COURSE CERTIFICATE 1: Python ================= -->
-        <div class="certificate-card card-style cert-card-course" data-category="courses" style="display: none;">
-          <div class="cert-img-container" data-cert-src="certificates/2 certificate.png" data-cert-title="Python Programming" data-cert-issuer="Cybernaut" data-cert-meta="Score: 80% • 30/04/2026 • ID: CNTTPY02600021" data-cert-badge="Cybernaut • 80%" role="button" tabindex="0" title="Click to view full certificate">
-            <img src="certificates/2 certificate.png" alt="Python Certificate Preview" class="cert-img" loading="lazy" />
-            <span class="cert-score-badge">Score: 80%</span>
-            <div class="cert-hover-hint">
-              <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg>
-              <span>View Fullscreen</span>
-            </div>
-          </div>
-          <div class="cert-body">
-            <span class="cert-org-tag">Cybernaut</span>
-            <h3 class="cert-card-title">Python Programming</h3>
-            <p class="cert-course-name">Cybernaut's Tech Trio Course on Python</p>
-            <p class="cert-desc-text">Comprehensive course covering core Python, data structures, algorithms, and practical programming fundamentals.</p>
-            <div class="cert-meta-info">
-              <span class="cert-meta-item">
-                <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
-                30/04/2026
+        <!-- 4. Other Certifications -->
+        <div class="cert-accordion-item">
+          <button type="button" class="cert-accordion-trigger" aria-expanded="false" aria-controls="cert-panel-other" id="cert-heading-other">
+            <span class="cert-accordion-left">
+              <span class="cert-cat-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2"/><line x1="7" y1="9" x2="17" y2="9"/><line x1="7" y1="13" x2="13" y2="13"/></svg>
               </span>
-              <span class="cert-meta-item cert-id-text">ID: CNTTPY02600021</span>
-            </div>
-            <div class="cert-actions">
-              <button type="button" class="btn-view-cert" data-cert-src="certificates/2 certificate.png" data-cert-title="Python Programming" data-cert-issuer="Cybernaut" data-cert-meta="Score: 80% • 30/04/2026 • ID: CNTTPY02600021" data-cert-badge="Cybernaut • 80%">
-                <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
-                View Certificate
-              </button>
-            </div>
-          </div>
-        </div>
-
-        <!-- ================= COURSE CERTIFICATE 2: C++ ================= -->
-        <div class="certificate-card card-style cert-card-course" data-category="courses" style="display: none;">
-          <div class="cert-img-container" data-cert-src="certificates/Ganesh A_Certificate.png" data-cert-title="C++ Programming" data-cert-issuer="Cybernaut" data-cert-meta="Score: 75% • 14/02/2026 • ID: CNTTCPP02600021" data-cert-badge="Cybernaut • 75%" role="button" tabindex="0" title="Click to view full certificate">
-            <img src="certificates/Ganesh A_Certificate.png" alt="C++ Certificate Preview" class="cert-img" loading="lazy" />
-            <span class="cert-score-badge">Score: 75%</span>
-            <div class="cert-hover-hint">
-              <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg>
-              <span>View Fullscreen</span>
-            </div>
-          </div>
-          <div class="cert-body">
-            <span class="cert-org-tag">Cybernaut</span>
-            <h3 class="cert-card-title">C++ Programming</h3>
-            <p class="cert-course-name">Cybernaut's Tech Trio Course on C++</p>
-            <p class="cert-desc-text">In-depth exploration of Object-Oriented Programming (OOP), pointers, memory management, and Standard Template Library.</p>
-            <div class="cert-meta-info">
-              <span class="cert-meta-item">
-                <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
-                14/02/2026
+              <span class="cert-cat-text-wrap">
+                <span class="cert-cat-title">Other Certifications</span>
+                <span class="cert-cat-count">2 Certificates</span>
               </span>
-              <span class="cert-meta-item cert-id-text">ID: CNTTCPP02600021</span>
-            </div>
-            <div class="cert-actions">
-              <button type="button" class="btn-view-cert" data-cert-src="certificates/Ganesh A_Certificate.png" data-cert-title="C++ Programming" data-cert-issuer="Cybernaut" data-cert-meta="Score: 75% • 14/02/2026 • ID: CNTTCPP02600021" data-cert-badge="Cybernaut • 75%">
-                <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
-                View Certificate
-              </button>
-            </div>
-          </div>
-        </div>
-
-        <!-- ================= COURSE CERTIFICATE 3: Java ================= -->
-        <div class="certificate-card card-style cert-card-course" data-category="courses" style="display: none;">
-          <div class="cert-img-container" data-cert-src="certificates/3 certificate.png" data-cert-title="Java Programming" data-cert-issuer="Cybernaut" data-cert-meta="Score: 67% • 24/03/2026 • ID: CNTTJV02600021" data-cert-badge="Cybernaut • 67%" role="button" tabindex="0" title="Click to view full certificate">
-            <img src="certificates/3 certificate.png" alt="Java Certificate Preview" class="cert-img" loading="lazy" />
-            <span class="cert-score-badge">Score: 67%</span>
-            <div class="cert-hover-hint">
-              <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg>
-              <span>View Fullscreen</span>
-            </div>
-          </div>
-          <div class="cert-body">
-            <span class="cert-org-tag">Cybernaut</span>
-            <h3 class="cert-card-title">Java Programming</h3>
-            <p class="cert-course-name">Cybernaut's Tech Trio Course on Java</p>
-            <p class="cert-desc-text">Core Java concepts, classes, inheritance, polymorphism, exception handling, and collections framework.</p>
-            <div class="cert-meta-info">
-              <span class="cert-meta-item">
-                <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
-                24/03/2026
-              </span>
-              <span class="cert-meta-item cert-id-text">ID: CNTTJV02600021</span>
-            </div>
-            <div class="cert-actions">
-              <button type="button" class="btn-view-cert" data-cert-src="certificates/3 certificate.png" data-cert-title="Java Programming" data-cert-issuer="Cybernaut" data-cert-meta="Score: 67% • 24/03/2026 • ID: CNTTJV02600021" data-cert-badge="Cybernaut • 67%">
-                <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
-                View Certificate
-              </button>
-            </div>
-          </div>
-        </div>
-
-        <!-- ================= COURSE CERTIFICATE 4: UI/UX Design ================= -->
-        <div class="certificate-card card-style cert-card-course" data-category="courses" style="display: none;">
-          <div class="cert-img-container" data-cert-src="certificates/GANESH_UIUX.png" data-cert-title="UI / UX Design" data-cert-issuer="GTN Arts College" data-cert-meta="04/05/2026 – 14/05/2026 • Reg: 24UCSC014" data-cert-badge="GTN Arts • Verified" role="button" tabindex="0" title="Click to view full certificate">
-            <img src="certificates/GANESH_UIUX.png" alt="UI/UX Design Certificate Preview" class="cert-img" loading="lazy" />
-            <span class="cert-score-badge cert-badge-verified">Verified</span>
-            <div class="cert-hover-hint">
-              <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg>
-              <span>View Fullscreen</span>
-            </div>
-          </div>
-          <div class="cert-body">
-            <span class="cert-org-tag">GTN Arts College</span>
-            <h3 class="cert-card-title">UI / UX Design</h3>
-            <p class="cert-course-name">UI / UX Design Certificate Course</p>
-            <p class="cert-desc-text">Practical training in user-centered design principles, wireframing, high-fidelity prototyping, and design systems in Figma.</p>
-            <div class="cert-meta-info">
-              <span class="cert-meta-item">
-                <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
-                04/05/2026 - 14/05/2026
-              </span>
-              <span class="cert-meta-item cert-id-text">Reg: 24UCSC014</span>
-            </div>
-            <div class="cert-actions">
-              <button type="button" class="btn-view-cert" data-cert-src="certificates/GANESH_UIUX.png" data-cert-title="UI / UX Design" data-cert-issuer="GTN Arts College" data-cert-meta="04/05/2026 – 14/05/2026 • Reg: 24UCSC014" data-cert-badge="GTN Arts • Verified">
-                <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
-                View Certificate
-              </button>
+            </span>
+            <span class="cert-toggle-icon" aria-hidden="true">
+              <span class="toggle-bar toggle-bar-h"></span>
+              <span class="toggle-bar toggle-bar-v"></span>
+            </span>
+          </button>
+          <div class="cert-accordion-panel" id="cert-panel-other" role="region" aria-labelledby="cert-heading-other" aria-hidden="true">
+            <div class="cert-accordion-inner">
+              <ul class="cert-list">
+                <li>
+                  <button type="button" class="cert-list-row"
+                    data-cert-src="certificates/cert-idea-to-mvp.jpg"
+                    data-cert-download="certificates/cert-idea-to-mvp.jpg"
+                    data-cert-download-name="Idea_to_MVP_SDTP26.jpg"
+                    data-cert-title="Idea to MVP"
+                    data-cert-issuer="G.T.N. Arts College (Autonomous), Dindigul"
+                    data-cert-meta="One Week Skill Development Training Program (SDTP-26) • 02 to 10 September 2026"
+                    data-cert-badge="Skill Development • SDTP-26">
+                    <span class="cert-row-left">
+                      <span class="cert-row-dot" aria-hidden="true">
+                        <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg>
+                      </span>
+                      <span class="cert-row-info">
+                        <span class="cert-row-name">Idea to MVP</span>
+                        <span class="cert-row-meta">G.T.N. Arts College (Autonomous) &bull; SDTP-26 &bull; Sep 2026</span>
+                      </span>
+                    </span>
+                    <span class="cert-row-action">
+                      <span>View</span>
+                      <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+                    </span>
+                  </button>
+                </li>
+                <li>
+                  <button type="button" class="cert-list-row"
+                    data-cert-src="certificates/cert-ai-for-everyone.jpg"
+                    data-cert-download="certificates/cert-ai-for-everyone.jpg"
+                    data-cert-download-name="AI_for_Everyone_SDTP26.jpg"
+                    data-cert-title="AI for Everyone"
+                    data-cert-issuer="G.T.N. Arts College (Autonomous), Dindigul"
+                    data-cert-meta="One Week Skill Development Training Program (SDTP-26) • 02 to 10 September 2026"
+                    data-cert-badge="Skill Development • SDTP-26">
+                    <span class="cert-row-left">
+                      <span class="cert-row-dot" aria-hidden="true">
+                        <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg>
+                      </span>
+                      <span class="cert-row-info">
+                        <span class="cert-row-name">AI for Everyone</span>
+                        <span class="cert-row-meta">G.T.N. Arts College (Autonomous) &bull; SDTP-26 &bull; Sep 2026</span>
+                      </span>
+                    </span>
+                    <span class="cert-row-action">
+                      <span>View</span>
+                      <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+                    </span>
+                  </button>
+                </li>
+              </ul>
             </div>
           </div>
         </div>
@@ -889,10 +1062,19 @@
         </div>
         <div class="cert-modal-footer">
           <p class="cert-modal-desc" id="modalCertDesc"></p>
-          <a href="" target="_blank" rel="noopener noreferrer" id="modalCertOpenOriginal" class="btn-modal-open">
-            <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
-            Open Full Size
-          </a>
+          <div class="cert-modal-actions">
+            <a href="" download id="modalCertDownload" class="btn-modal-download">
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+              Download Certificate
+            </a>
+            <a href="" target="_blank" rel="noopener noreferrer" id="modalCertOpenOriginal" class="btn-modal-open">
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+              Open Full Size
+            </a>
+            <button type="button" id="certModalCloseFooter" class="btn-modal-close-text">
+              Close
+            </button>
+          </div>
         </div>
       </div>
     </div>
