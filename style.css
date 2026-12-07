@@ -1,28 +1,30 @@
 /* =============================================================
    GANESH PORTFOLIO — style.css
-   Color Theme: Professional Navy Blue (#0f2537), Light Blue (#0284c7, #e0f2fe), White (#ffffff)
+   Color Theme: Dark Navy Blue (#050B1E), Electric Blue (#1677FF), Neon Green (#39FF14), White (#FFFFFF), Soft Light Blue (#A8C7FF)
    ============================================================= */
 
 /* ---------- CSS VARIABLES ---------- */
 :root {
   /* Colors */
-  --clr-navy:           #0f2537;
-  --clr-navy-dark:      #0b1e36;
-  --clr-blue:           #0284c7;
-  --clr-blue-bright:    #2563eb;
-  --clr-blue-light:     #e0f2fe;
-  --clr-blue-soft:      #f0f7ff;
+  --clr-navy:           #ffffff;
+  --clr-navy-dark:      #050B1E;
+  --clr-blue:           #1677FF;
+  --clr-blue-bright:    #3898ff;
+  --clr-blue-light:     rgba(22, 119, 255, 0.28);
+  --clr-blue-soft:      rgba(22, 119, 255, 0.12);
+  --clr-neon:           #39FF14;
+  --clr-neon-soft:      rgba(57, 255, 20, 0.12);
   
-  --clr-bg:             #f8fafc;
-  --clr-card-bg:        #ffffff;
+  --clr-bg:             #071029;
+  --clr-card-bg:        #0b1533;
 
-  --clr-text-dark:      #0f172a;
-  --clr-text-muted:     #475569;
-  --clr-text-light:     #94a3b8;
+  --clr-text-dark:      #ffffff;
+  --clr-text-muted:     #A8C7FF;
+  --clr-text-light:     #82a8eb;
   --clr-white:          #ffffff;
 
-  --clr-border:         #e2e8f0;
-  --clr-border-blue:    rgba(2, 132, 199, 0.25);
+  --clr-border:         rgba(22, 119, 255, 0.22);
+  --clr-border-blue:    rgba(22, 119, 255, 0.55);
 
   /* Typography */
   --font-sans:          'Inter', system-ui, -apple-system, sans-serif;
@@ -31,9 +33,9 @@
   --font-script:        'Caveat', cursive, sans-serif;
 
   /* Shadows & Radius */
-  --shadow-card:        0 10px 30px rgba(15, 37, 55, 0.07);
-  --shadow-hover:       0 16px 40px rgba(2, 132, 199, 0.15);
-  --shadow-glow:        0 0 30px rgba(2, 132, 199, 0.2);
+  --shadow-card:        0 10px 30px rgba(0, 0, 0, 0.35);
+  --shadow-hover:       0 16px 40px rgba(22, 119, 255, 0.22);
+  --shadow-glow:        0 0 28px rgba(22, 119, 255, 0.32);
 
   --radius-sm:          8px;
   --radius-md:          16px;
@@ -52,7 +54,7 @@ html {
 
 body {
   font-family: var(--font-sans);
-  background: #ffffff;
+  background: #050B1E;
   color: var(--clr-text-dark);
   line-height: 1.6;
   overflow-x: hidden;
@@ -415,7 +417,7 @@ ul { list-style: none; }
   z-index: 0;
   pointer-events: none;
   overflow: hidden;
-  background: linear-gradient(180deg, #ffffff 0%, #f8fbff 55%, #ffffff 100%);
+  background: linear-gradient(180deg, #050B1E 0%, #071230 55%, #050B1E 100%);
 }
 
 .ambient-parallax {
@@ -618,22 +620,22 @@ ul { list-style: none; }
 .btn-primary {
   background: var(--clr-blue);
   color: #ffffff;
-  box-shadow: 0 8px 24px rgba(2, 132, 199, 0.35);
+  box-shadow: 0 8px 24px rgba(22, 119, 255, 0.38);
 }
 .btn-primary:hover {
-  background: #0369a1;
-  box-shadow: 0 12px 28px rgba(2, 132, 199, 0.5);
+  background: #2584ff;
+  box-shadow: 0 12px 28px rgba(22, 119, 255, 0.55);
 }
 
 .btn-outline {
-  background: #ffffff;
-  color: var(--clr-navy);
+  background: rgba(11, 21, 51, 0.85);
+  color: var(--clr-white);
   border: 1.5px solid var(--clr-border);
 }
 .btn-outline:hover {
-  border-color: var(--clr-blue);
-  color: var(--clr-blue);
-  background: var(--clr-blue-soft);
+  border-color: var(--clr-neon);
+  color: var(--clr-neon);
+  background: var(--clr-neon-soft);
 }
 
 /* ---------- NAVBAR ---------- */
@@ -642,14 +644,14 @@ ul { list-style: none; }
   top: 0; left: 0; right: 0;
   height: var(--nav-height);
   z-index: 1000;
-  background: rgba(255, 255, 255, 0.92);
+  background: rgba(5, 11, 30, 0.9);
   backdrop-filter: blur(16px);
   -webkit-backdrop-filter: blur(16px);
   border-bottom: 1px solid var(--clr-border);
   transition: background 0.3s ease, box-shadow 0.3s ease;
 }
 .navbar.scrolled {
-  box-shadow: 0 4px 20px rgba(15, 37, 55, 0.08);
+  box-shadow: 0 6px 26px rgba(0, 0, 0, 0.45);
 }
 
 .nav-container {
@@ -669,7 +671,7 @@ ul { list-style: none; }
   color: var(--clr-navy);
   letter-spacing: 0.02em;
 }
-.logo-bracket { color: var(--clr-blue); }
+.logo-bracket { color: var(--clr-neon); }
 
 .nav-links {
   display: flex;
@@ -723,7 +725,7 @@ ul { list-style: none; }
   flex-direction: column;
   align-items: center;
   justify-content: center;
-  background: rgba(255, 255, 255, 0.56);
+  background: rgba(5, 11, 30, 0.72);
   padding: 40px 24px 60px;
   overflow: hidden;
   box-sizing: border-box;
@@ -809,12 +811,12 @@ ul { list-style: none; }
   font-family: var(--font-display, 'Inter', sans-serif);
   font-size: clamp(3.0rem, 7.8vw, 5.8rem);
   font-weight: 800;
-  color: #044596;
+  color: #ffffff;
   letter-spacing: -0.025em;
   line-height: 1.06;
   margin: 0;
   user-select: text;
-  text-shadow: 0 2px 12px rgba(4, 69, 150, 0.08);
+  text-shadow: 0 4px 24px rgba(22, 119, 255, 0.35);
 }
 
 .welcome-portfolio-wrap {
@@ -829,7 +831,7 @@ ul { list-style: none; }
 .portfolio-dash {
   width: clamp(28px, 5.5vw, 52px);
   height: 2.2px;
-  background-color: #044596;
+  background-color: var(--clr-blue);
   border-radius: 2px;
   flex-shrink: 0;
 }
@@ -839,7 +841,7 @@ ul { list-style: none; }
   font-size: clamp(0.95rem, 2.2vw, 1.4rem);
   font-weight: 700;
   letter-spacing: 0.32em;
-  color: #044596;
+  color: #A8C7FF;
   text-transform: uppercase;
   padding-left: 0.32em;
   user-select: text;
@@ -882,7 +884,7 @@ ul { list-style: none; }
 /* ---------- HERO SECTION ---------- */
 .hero-section {
   padding: calc(var(--nav-height) + 50px) 0 80px;
-  background: rgba(255, 255, 255, 0.54);
+  background: rgba(5, 11, 30, 0.72);
   position: relative;
 }
 
@@ -1043,7 +1045,7 @@ ul { list-style: none; }
 }
 
 /* ---------- ABOUT ME SECTION ---------- */
-.about-section { background: rgba(248, 250, 252, 0.62); }
+.about-section { background: rgba(7, 16, 41, 0.78); }
 
 .about-grid {
   display: grid;
@@ -1171,7 +1173,7 @@ ul { list-style: none; }
 .quote-laptop-icon { margin-top: 10px; }
 
 /* ---------- EDUCATION & EXPERIENCE ---------- */
-.edu-exp-section { background: rgba(255, 255, 255, 0.54); }
+.edu-exp-section { background: rgba(5, 11, 30, 0.72); }
 
 .edu-exp-container {
   max-width: 800px;
@@ -1259,7 +1261,7 @@ ul { list-style: none; }
 }
 
 /* ---------- DETAILED SKILLS SECTION ---------- */
-.skills-section { background: rgba(248, 250, 252, 0.62); }
+.skills-section { background: rgba(7, 16, 41, 0.78); }
 
 .skills-grid-detailed {
   display: grid;
@@ -1305,7 +1307,7 @@ ul { list-style: none; }
 
 /* ---------- DEDICATED RESUME SECTION ---------- */
 .resume-section {
-  background: rgba(255, 255, 255, 0.54);
+  background: rgba(5, 11, 30, 0.72);
 }
 
 .resume-card-box {
@@ -1397,7 +1399,7 @@ ul { list-style: none; }
 
 /* ---------- CERTIFICATES SECTION (EXPANDABLE ACCORDION) ---------- */
 .certificates-section {
-  background: rgba(248, 250, 252, 0.62);
+  background: rgba(7, 16, 41, 0.78);
 }
 
 .cert-accordion {
@@ -1890,7 +1892,7 @@ ul { list-style: none; }
 }
 
 /* ---------- PROJECTS SECTION ---------- */
-.projects-section { background: rgba(255, 255, 255, 0.54); }
+.projects-section { background: rgba(5, 11, 30, 0.72); }
 
 .projects-list {
   display: flex;
@@ -1996,7 +1998,7 @@ ul { list-style: none; }
 .contact-section {
   position: relative;
   z-index: 1;
-  background: rgba(255, 255, 255, 0.58);
+  background: rgba(7, 16, 41, 0.78);
   overflow: hidden;
   padding: 100px 0;
 }
@@ -2261,5 +2263,124 @@ ul { list-style: none; }
     font-size: 0.8rem;
     letter-spacing: 0.18em;
     padding-left: 0.18em;
+  }
+}
+
+/* =============================================================
+   DARK NAVY + ELECTRIC BLUE + NEON GREEN THEME OVERRIDES
+   ============================================================= */
+.nav-link.active,
+.nav-link:hover {
+  color: #ffffff;
+  background: rgba(22, 119, 255, 0.18);
+  box-shadow: inset 0 0 0 1px rgba(22, 119, 255, 0.4);
+}
+.nav-link.active {
+  color: var(--clr-neon);
+  box-shadow: inset 0 0 0 1px rgba(57, 255, 20, 0.35);
+}
+
+.section-underline {
+  background: linear-gradient(90deg, var(--clr-blue), var(--clr-neon));
+  box-shadow: 0 0 14px rgba(22, 119, 255, 0.45);
+}
+
+.resume-badge,
+.project-category-badge,
+.cert-modal-badge {
+  background: rgba(57, 255, 20, 0.1);
+  border-color: rgba(57, 255, 20, 0.35);
+  color: var(--clr-neon);
+}
+
+.cert-accordion-item {
+  background: var(--clr-card-bg);
+}
+.cert-accordion-trigger {
+  background: var(--clr-card-bg);
+}
+.cert-accordion-trigger:hover {
+  background: #101e45;
+}
+.cert-accordion-item.is-open .cert-accordion-trigger {
+  background: linear-gradient(90deg, rgba(22, 119, 255, 0.16) 0%, var(--clr-card-bg) 100%);
+}
+.cert-accordion-item.is-open .cert-cat-icon,
+.cert-accordion-trigger:hover .cert-cat-icon {
+  background: var(--clr-blue);
+  border-color: var(--clr-blue);
+  color: #ffffff;
+  box-shadow: 0 0 16px rgba(22, 119, 255, 0.45);
+}
+.cert-accordion-item.is-open .cert-cat-count {
+  color: var(--clr-neon);
+}
+.cert-accordion-item.is-open .cert-toggle-icon {
+  background: var(--clr-blue);
+  border-color: var(--clr-blue);
+}
+.cert-list-row {
+  background: #081028;
+}
+.cert-list-row:hover {
+  background: rgba(22, 119, 255, 0.14);
+  border-color: var(--clr-blue);
+}
+.cert-row-dot {
+  background: var(--clr-card-bg);
+}
+.cert-row-action {
+  background: var(--clr-card-bg);
+}
+.cert-list-row:hover .cert-row-action {
+  background: var(--clr-blue);
+  border-color: var(--clr-neon);
+  color: #ffffff;
+}
+.cert-empty-note {
+  background: #081028;
+}
+
+.cert-modal-dialog,
+.cert-modal-header {
+  background: var(--clr-card-bg);
+}
+.cert-modal-footer {
+  background: #081028;
+}
+.cert-modal-close,
+.btn-modal-close-text {
+  background: #101e45;
+  color: #ffffff;
+}
+.btn-modal-download {
+  background: #1677FF;
+}
+.btn-modal-download:hover {
+  background: #2584ff;
+}
+
+.project-icon-box.bg-blue-soft,
+.project-icon-box.bg-shield-soft,
+.project-icon-box.bg-cloud-soft,
+.project-icon-box.bg-code-soft {
+  background: rgba(22, 119, 255, 0.14);
+  border: 1px solid rgba(22, 119, 255, 0.3);
+  color: #A8C7FF;
+}
+
+.footer {
+  background: #030714;
+  border-top: 1px solid var(--clr-border);
+}
+.back-to-top:hover {
+  background: var(--clr-blue);
+  color: var(--clr-neon);
+  box-shadow: 0 0 14px rgba(22, 119, 255, 0.5);
+}
+
+@media (max-width: 768px) {
+  .nav-links {
+    background: #050B1E;
   }
 }
